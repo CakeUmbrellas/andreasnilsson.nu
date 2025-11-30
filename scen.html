@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+    
+<!-- HEAD -->
+    <head>
+        <meta charset=utf-8>
+        <title>Scen - Andreas Nilsson</title>
+        <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+        <link rel='stylesheet' 
+          type='text/css' 
+          href='andreasny.css'>
+          <link rel= "icon" 
+              type="image/x-icon"
+              href="bilder/icon.png">
+          <link rel='stylesheet' type='text/css' href='gallerystyle.css'>
+    </head>
+<!-- //HEAD -->
+
+
+<!-- BODY -->
+    <body>
+        
+        <!-- HEADER -->
+    <nav>   
+        <div class="logo">
+            <h4>Andreas Nilsson</h4>
+        </div>
+
+    <ul class="nav-links">
+        <li>
+            <a href="index.html">Hem</a>
+        </li>
+        
+        <li>
+            <a href="CV.html">CV</a>
+        </li>
+        
+        <li>
+            <a href="rostarbeten.html">Röstarbeten</a>
+        </li>
+        
+        <li>
+            <a href="omandreas.html">Om Andreas</a>
+        </li>
+
+        <li>
+            <a href="blogg.html">Då och nu</a>
+        </li>
+
+        <li>
+            <a href="ljudbild.html">Ljud & Bild</a>
+        </li>
+        
+        <li>
+            <a href="kontakt.html">Kontakt</a>
+        </li>
+    </ul>
+    
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+          <a href="index.html">Hem</a>
+          <a href="CV.html">CV</a>
+          <a href="rostarbeten.html">Röstarbeten</a>
+          <a href="omandreas.html">Om Andreas</a>
+          <a href="blogg.html">Då och Nu</a>
+          <a href="ljudbild.html">Ljud & Bild</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
+      </div>
+      
+      <span class="opennav"
+          onclick="openNav()">&#9776;
+      </span>
+    </nav>
+    <!-- //HEADER -->
+        
+        <!-- MAIN -->
+        <div id="scenbody">
+
+            <button onclick="topFunction()" 
+                    id="myBtn" 
+                    title="Gå till toppen av sidan">Topp
+            </button>
+
+            <div class="baka">
+                <a href="ljudbild.html">
+                    <img id="tillbaka" src="bilder/backarrow.png">
+                </a>
+                <h1>Scen</h1>
+            </div>
+
+            <h3>Tryck på någon av kategorierna för att se mer</h3>
+
+            <div id="knappar">
+                <button onclick="toggleBilder()" id="bilderButton">BILDER</button>
+                <button onclick="toggleVideor()" id="videorButton">VIDEOR</button>
+            </div>
+                
+            <div class="scengalleri">
+                    
+                <div id="scenbilder">
+                    <div class="gallery">
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/DSC_1637-8-scaled.jpg" 
+                            data-src="scenbilder/DSC_1637-8-scaled.jpg" 
+                            data-image="scenbilder/DSC_1637-8-scaled.jpg" 
+                            data-title="Föreställningen som havererar - 2023" 
+                            alt="Föreställningen som havererar - 2023">
+                            <div class="caption"><span>Föreställningen som havererar</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/DSC_2200-scaled.jpg" 
+                            data-src="scenbilder/DSC_2200-scaled.jpg" 
+                            data-image="scenbilder/DSC_2200-scaled.jpg" 
+                            data-title="Föreställningen som havererar - 2023" 
+                            alt="Föreställningen som havererar - 2023">
+                            <div class="caption"><span>Föreställningen som havererar</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/IMG_954711.jpg" 
+                            data-src="scenbilder/IMG_954711.jpg" 
+                            data-image="scenbilder/IMG_954711.jpg" 
+                            data-title="Pappor på Prov - 2023" 
+                            alt="Pappor på Prov - 2023">
+                            <div class="caption"><span>Pappor på Prov</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/2E80F854-CE62-4061-80E3-8EFE3E25F3DE.jpeg" 
+                            data-src="scenbilder/2E80F854-CE62-4061-80E3-8EFE3E25F3DE.jpeg"
+                            data-image="scenbilder/2E80F854-CE62-4061-80E3-8EFE3E25F3DE.jpeg"
+                            data-title="Tootsie inhopp" 
+                            alt="Tootsie inhopp">
+                            <div class="caption"><span>Tootsie inhopp</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/0DD1241D-56CE-417E-AEC9-1625431D3F60.JPG" 
+                            data-src="scenbilder/0DD1241D-56CE-417E-AEC9-1625431D3F60.JPG"
+                            data-image="scenbilder/0DD1241D-56CE-417E-AEC9-1625431D3F60.JPG"
+                            data-title="Tootsie - 2023" 
+                            alt="Tootsie - 2023">
+                            <div class="caption"><span>Tootsie</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/2022-08-15 16.02.26.jpg" 
+                            data-src="scenbilder/2022-08-15 16.02.26.jpg"
+                            data-image="scenbilder/2022-08-15 16.02.26.jpg"
+                            data-title="Konsert i Näsåker - 2022" 
+                            alt="Konsert i Näsåker - 2022">
+                            <div class="caption"><span>Konsert i Näsåker</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/baddat-for-trubbel-2022-003-122393-1000x600.jpeg" 
+                            data-src="scenbilder/baddat-for-trubbel-2022-003-122393-1000x600.jpeg"
+                            data-image="scenbilder/baddat-for-trubbel-2022-003-122393-1000x600.jpeg"
+                            data-title="Bäddat för Trubbel - 2022" 
+                            alt="Bäddat för Trubbel - 2022">
+                            <div class="caption"><span>Bäddat för Trubbel</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Amira6 (2).jpg" 
+                            data-src="scenbilder/Amira6 (2).jpg" 
+                            data-image="scenbilder/Amira6 (2).jpg" 
+                            data-title="Amira och demonerna - 2021" 
+                            alt="Amira och demonerna - 2021">
+                            <div class="caption"><span>Amira och demonerna</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/envärsting.jpg" 
+                            data-src="scenbilder/envärsting.jpg" 
+                            data-image="scenbilder/envärsting.jpg" 
+                            data-title="En värsting till syster - 2020" 
+                            alt="En värsting till syster - 2020">
+                            <div class="caption"><span>En värsting till syster</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/So this is christmas-2019 (1).jpeg" 
+                            data-src="scenbilder/So this is christmas-2019 (1).jpeg" 
+                            data-image="scenbilder/So this is christmas-2019 (1).jpeg" 
+                            data-title="So this is Christmas - 2019" 
+                            alt="So this is Christmas - 2019">
+                            <div class="caption"><span>So this is Christmas</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Trassel2.jpg" 
+                            data-src="scenbilder/Trassel2.jpg" 
+                            data-image="scenbilder/Trassel2.jpg" 
+                            data-title="Trassel - 2019" 
+                            alt="Trassel - 2019">
+                            <div class="caption"><span>Trassel</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Att bossa en bitch - Battista.jpg" 
+                            data-src="scenbilder/Att bossa en bitch - Battista.jpg" 
+                            data-image="scenbilder/Att bossa en bitch - Battista.jpg" 
+                            data-title="Att bossa en bitch" 
+                            alt="Att bossa en bitch">
+                            <div class="caption"><span>Att bossa en bitch</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Efterspel.jpeg" 
+                            data-src="scenbilder/Efterspel.jpeg" 
+                            data-image="scenbilder/Efterspel.jpeg" 
+                            data-title="Efterspel" 
+                            alt="Efterspel">
+                            <div class="caption"><span>Efterspel</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/HöjdarJulLunchad.jpg" 
+                            data-src="scenbilder/HöjdarJulLunchad.jpg" 
+                            data-image="scenbilder/HöjdarJulLunchad.jpg" 
+                            data-title="Höjdarjullunch - 2019" 
+                            alt="Höjdarjullunch - 2019">
+                            <div class="caption"><span>Höjdarjullunch</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Frogs eller Underjorden tur och retur-2018.jpeg" 
+                            data-src="scenbilder/Frogs eller Underjorden tur och retur-2018.jpeg" 
+                            data-image="scenbilder/Frogs eller Underjorden tur och retur-2018.jpeg" 
+                            data-title="Underjorden Tur & Retur - 2018" 
+                            alt="Underjorden Tur & Retur - 2018">
+                            <div class="caption"><span>Underjorden Tur & Retur</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/hl2.jpg" 
+                            data-src="scenbilder/hl2.jpg" 
+                            data-image="scenbilder/hl2.jpg" 
+                            data-title="Höjdarlunch - 2018" 
+                            alt="Höjdarlunch 2 - 2018">
+                            <div class="caption"><span>Höjdarlunch 2</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/hl7.jpg" 
+                            data-src="scenbilder/hl7.jpg" 
+                            data-image="scenbilder/hl7.jpg" 
+                            data-title="Höjdarlunch - 2018" 
+                            alt="Höjdarlunch 2 - 2018">
+                            <div class="caption"><span>Höjdarlunch 2</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/OD's Caprice-2017.jpeg" 
+                            data-src="scenbilder/OD's Caprice-2017.jpeg" 
+                            data-image="scenbilder/OD's Caprice-2017.jpeg" 
+                            data-title="OD's Caprice - 2017" 
+                            alt="OD's Caprice - 2017">
+                            <div class="caption"><span>OD's Caprice</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/degeer2.jpg" 
+                            data-src="scenbilder/degeer2.jpg" 
+                            data-image="scenbilder/degeer2.jpg" 
+                            data-title="Konsert i Norrköping - 2017" 
+                            alt="Konsert i Norrköping - 2017">
+                            <div class="caption"><span>Konsert i Norrköping</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Flaggan i topp-2017.jpeg" 
+                            data-src="scenbilder/Flaggan i topp-2017.jpeg" 
+                            data-image="scenbilder/Flaggan i topp-2017.jpeg" 
+                            data-title="Flaggan i topp - 2017" 
+                            alt="Flaggan i topp - 2017">
+                            <div class="caption"><span>Flaggan i topp</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Bullets over Broadway-2016.jpeg" 
+                            data-src="scenbilder/Bullets over Broadway-2016.jpeg" 
+                            data-image="scenbilder/Bullets over Broadway-2016.jpeg" 
+                            data-title="Bullets over Broadway - 2016" 
+                            alt="Bullets over Broadway - 2016">
+                            <div class="caption"><span>Bullets over Broadway</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Rakt ner i fickan-2016 (1).jpeg" 
+                            data-src="scenbilder/Rakt ner i fickan-2016 (1).jpeg" 
+                            data-image="scenbilder/Rakt ner i fickan-2016 (1).jpeg" 
+                            data-title="Rakt ner i fickan - 2016" 
+                            alt="Rakt ner i fickan - 2016">
+                            <div class="caption"><span>Rakt ner i fickan</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/P1030331-2.jpg" 
+                            data-src="scenbilder/P1030331-2.jpg" 
+                            data-image="scenbilder/P1030331-2.jpg" 
+                            data-title="Rakt ner i fickan - 2016" 
+                            alt="Rakt ner i fickan - 2016">
+                            <div class="caption"><span>Rakt ner i fickan</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Förklädet-2015.jpeg" 
+                            data-src="scenbilder/Förklädet-2015.jpeg" 
+                            data-image="scenbilder/Förklädet-2015.jpeg" 
+                            data-title="Förklädet" 
+                            alt="Förklädet">
+                            <div class="caption"><span>Förklädet</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/1897935_792910567420221_139000589246743800_n.jpg" 
+                            data-src="scenbilder/1897935_792910567420221_139000589246743800_n.jpg" 
+                            data-image="scenbilder/1897935_792910567420221_139000589246743800_n.jpg" 
+                            data-title="Höjdarlunch" 
+                            alt="Höjdarlunch">
+                            <div class="caption"><span>Höjdarlunch</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/10298891_792910554086889_1360666551542813276_n.jpg" 
+                            data-src="scenbilder/10298891_792910554086889_1360666551542813276_n.jpg" 
+                            data-image="scenbilder/10298891_792910554086889_1360666551542813276_n.jpg" 
+                            data-title="Höjdarlunch" 
+                            alt="Höjdarlunch">
+                            <div class="caption"><span>Höjdarlunch</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Trollkarlen från Oz-2014 (1).jpeg" 
+                            data-src="scenbilder/Trollkarlen från Oz-2014 (1).jpeg" 
+                            data-image="scenbilder/Trollkarlen från Oz-2014 (1).jpeg" 
+                            data-title="Trollkarlen från Oz - 2014" 
+                            alt="Trollkarlen från Oz - 2014">
+                            <div class="caption"><span>Trollkarlen från Oz</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Puckad kärlek-2015 (1).jpeg" 
+                            data-src="scenbilder/Puckad kärlek-2015 (1).jpeg" 
+                            data-image="scenbilder/Puckad kärlek-2015 (1).jpeg" 
+                            data-title="Puckad Kärlek - 2015" 
+                            alt="Puckad Kärlek - 2015">
+                            <div class="caption"><span>Puckad Kärlek</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Komedi av misstag-2014.jpeg" 
+                            data-src="scenbilder/Komedi av misstag-2014.jpeg" 
+                            data-image="scenbilder/Komedi av misstag-2014.jpeg" 
+                            data-title="Komedi av misstag - 2014" 
+                            alt="Komedi av misstag - 2014">
+                            <div class="caption"><span>Komedi av misstag</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Jumpy-2013.jpeg" 
+                            data-src="scenbilder/Jumpy-2013.jpeg" 
+                            data-image="scenbilder/Jumpy-2013.jpeg" 
+                            data-title="Jumpy - 2013" 
+                            alt="Jumpy - 2013">
+                            <div class="caption"><span>Jumpy</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/20130916_Jumpy_005_l.jpg" 
+                            data-src="scenbilder/20130916_Jumpy_005_l.jpg" 
+                            data-image="scenbilder/20130916_Jumpy_005_l.jpg" 
+                            data-title="Jumpy - 2013" 
+                            alt="Jumpy - 2013">
+                            <div class="caption"><span>Jumpy</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/12916704_524235724422442_3283020286450604905_o.jpg" 
+                            data-src="scenbilder/12916704_524235724422442_3283020286450604905_o.jpg" 
+                            data-image="scenbilder/12916704_524235724422442_3283020286450604905_o.jpg" 
+                            data-title="Ariel & Caliban - 2013" 
+                            alt="Ariel & Caliban - 2013">
+                            <div class="caption"><span>Ariel & Caliban</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/LEzcPiX8mhHp0sLSyQrve1aREKw.jpeg" 
+                            data-src="scenbilder/LEzcPiX8mhHp0sLSyQrve1aREKw.jpeg" 
+                            data-image="scenbilder/LEzcPiX8mhHp0sLSyQrve1aREKw.jpeg" 
+                            data-title="På Bettet - 2013" 
+                            alt="På Bettet - 2013">
+                            <div class="caption"><span>På Bettet</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/PåBettet-Andreas.jpg" 
+                            data-src="scenbilder/PåBettet-Andreas.jpg" 
+                            data-image="scenbilder/PåBettet-Andreas.jpg" 
+                            data-title="På Bettet - 2013" 
+                            alt="På Bettet - 2013">
+                            <div class="caption"><span>På Bettet</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Hide Rock-2012 (1).jpeg" 
+                            data-src="scenbilder/Hide Rock-2012 (1).jpeg" 
+                            data-image="scenbilder/Hide Rock-2012 (1).jpeg" 
+                            data-title="Hide Rock - 2012" 
+                            alt="Hide Rock - 2012">
+                            <div class="caption"><span>Hide Rock</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/rampfeber_40.jpg" 
+                            data-src="scenbilder/rampfeber_40.jpg" 
+                            data-image="scenbilder/rampfeber_40.jpg" 
+                            data-title="Rampfeber - 2012" 
+                            alt="Rampfeber - 2012">
+                            <div class="caption"><span>Rampfeber</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/allt_18.jpg" 
+                            data-src="scenbilder/allt_18.jpg" 
+                            data-image="scenbilder/allt_18.jpg" 
+                            data-title="Allt eller inget - 2011" 
+                            alt="Allt eller inget - 2011">
+                            <div class="caption"><span>Allt eller inget</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Somjagvillhadet.jpg" 
+                            data-src="scenbilder/Somjagvillhadet.jpg" 
+                            data-image="scenbilder/Somjagvillhadet.jpg" 
+                            data-title="Som JAG vill ha det - 2011" 
+                            alt="Som JAG vill ha det - 2011">
+                            <div class="caption"><span>Som JAG vill ha det</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Andreas-Nilsson12.jpg" 
+                            data-src="scenbilder/Andreas-Nilsson12.jpg" 
+                            data-image="scenbilder/Andreas-Nilsson12.jpg" 
+                            data-title="Som JAG vill ha det - 2011" 
+                            alt="Som JAG vill ha det - 2011">
+                            <div class="caption"><span>Som JAG vill ha det</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Banankontakt-2010 (1).jpeg" 
+                            data-src="scenbilder/Banankontakt-2010 (1).jpeg" 
+                            data-image="scenbilder/Banankontakt-2010 (1).jpeg" 
+                            data-title="Banankontakt - 2010" 
+                            alt="Banankontakt - 2010">
+                            <div class="caption"><span>Banankontakt</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Banankontakt-2010.jpeg" 
+                            data-src="scenbilder/Banankontakt-2010.jpeg" 
+                            data-image="scenbilder/Banankontakt-2010.jpeg" 
+                            data-title="Banankontakt - 2010" 
+                            alt="Banankontakt - 2010">
+                            <div class="caption"><span>Banankontakt</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Som ni vill ha det-2009 (1).jpeg" 
+                            data-src="scenbilder/Som ni vill ha det-2009 (1).jpeg" 
+                            data-image="scenbilder/Som ni vill ha det-2009 (1).jpeg" 
+                            data-title="Som ni vill ha det - 2009" 
+                            alt="Som ni vill ha det - 2009">
+                            <div class="caption"><span>Som ni vill ha det</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Gagarin Way3.jpg" 
+                            data-src="scenbilder/Gagarin Way3.jpg" 
+                            data-image="scenbilder/Gagarin Way3.jpg" 
+                            data-title="Gagarin Way - 2007" 
+                            alt="Gagarin Way - 2007">
+                            <div class="caption"><span>Gagarin Way</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Gagarin Way4.jpg" 
+                            data-src="scenbilder/Gagarin Way4.jpg" 
+                            data-image="scenbilder/Gagarin Way4.jpg" 
+                            data-title="Gagarin Way - 2007" 
+                            alt="Gagarin Way - 2007">
+                            <div class="caption"><span>Gagarin Way</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/En midsommarnattsdröm 13.jpeg" 
+                            data-src="scenbilder/En Midsommarnattsdröm 13.jpeg" 
+                            data-image="scenbilder/En Midsommarnattsdröm 13.jpeg" 
+                            data-title="En Midsommarnattsdröm - 2002" 
+                            alt="En Midsommarnattsdröm - 2002">
+                            <div class="caption"><span>En Midsommarnattsdröm</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/andreas.jpg" 
+                            data-src="scenbilder/andreas.jpg" 
+                            data-image="scenbilder/andreas.jpg" 
+                            data-title="King Lear - 2001" 
+                            alt="King Lear - 2001">
+                            <div class="caption"><span>King Lear</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/King-Lear-StackarsTom-2001.jpg.jpeg" 
+                            data-src="scenbilder/King-Lear-StackarsTom-2001.jpg.jpeg" 
+                            data-image="scenbilder/King-Lear-StackarsTom-2001.jpg.jpeg" 
+                            data-title="King Lear - 2001" 
+                            alt="King Lear - 2001">
+                            <div class="caption"><span>King Lear</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Trettondagsafton-Andreas blek af nosen-1999.jpeg" 
+                            data-src="scenbilder/Trettondagsafton-Andreas blek af nosen-1999.jpeg" 
+                            data-image="scenbilder/Trettondagsafton-Andreas blek af nosen-1999.jpeg" 
+                            data-title="Trettondagsafton - 1999" 
+                            alt="Trettondagsafton - 1999">
+                            <div class="caption"><span>Trettondagsafton</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="scenbilder/Stridshästen-1988.jpeg" 
+                            data-src="scenbilder/Stridshästen-1988.jpeg" 
+                            data-image="scenbilder/Stridshästen-1988.jpeg" 
+                            data-title="Stridshästen - 1988" 
+                            alt="Stridshästen - 1988">
+                            <div class="caption"><span>Stridshästen</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="scenvideor"> 
+                    <div id="videorutor">
+                        <div class="videoimg">
+                            <img src="scenbilder/amirathumb.png" onclick="openModal();currentSlide(1)" class="thumb">
+                            <p>Amira och demonerna<br>Länsteatern Gotland</p>
+                        </div>
+                        
+                        <div class="videoimg">
+                            <img src="scenbilder/puckadkärlekthumb.jpg" onclick="openModal();currentSlide(2)" class="thumb">
+                            <p>Puckad Kärlek<br>Unga Roma</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/soppreceptet.jpg" onclick="openModal();currentSlide(3)" class="thumb">
+                            <p>Soppreceptet -<br>Höjdarlunch HelgKajjan</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/förklädetthumb.jpg" onclick="openModal();currentSlide(4)" class="thumb">
+                            <p>Förklädet<br>Göta Lejon</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/attbossaenbitchthumb.jpg" onclick="openModal();currentSlide(5)" class="thumb">
+                            <p>Att bossa en bitch<br>Unga Roma</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/bulletsoverbroadwaythumb.jpg" onclick="openModal();currentSlide(6)" class="thumb">
+                            <p>Bullets over Broadway<br>Göta Lejon</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/fairytailofnewyorkthumb.jpg" onclick="openModal();currentSlide(7)" class="thumb">
+                            <p>Fairytail of New York<br>So this is Christmas</p>
+                          </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/påbettetthumb.jpg" onclick="openModal();currentSlide(8)" class="thumb">
+                            <p>På Bettet<br>Dröse & Norberg</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/somnivillhadetthumb.jpg" onclick="openModal();currentSlide(9)" class="thumb">
+                            <p>Som ni vill ha det<br>Unga Roma</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="scenbilder/kinglearthumb.jpeg" onclick="openModal();currentSlide(10)" class="thumb">
+                            <p>Kung Lear<br>Romateatern</p>
+                        </div>
+                    </div>
+
+
+                    <div id="myModal" class="modal">
+                        <span class="close cursor" onclick="closeModal()">&times;</span>
+                        <div class="modal-content">
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">1 / 10</div>
+                            <iframe width="100%" 
+                                    title="vimeo-player" 
+                                    src="https://player.vimeo.com/video/655253121?h=00b805e55d" 
+                                    frameborder="0" 
+                                    allowfullscreen>
+                            </iframe>
+                          </div>
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">2 / 10</div>
+                            <iframe width="100%" 
+                                    src="https://www.youtube.com/embed/lu-4CXQThs0" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">3 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/Nu0SbEHLoos" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+                          
+                          <div class="mySlides">
+                            <div class="numbertext">4 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/0XTbcTuYCSk" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">5 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/kphgY150p8Y" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">6 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/saP81evbSlc" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">7 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/KYgHvdkQPIY" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">8 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/KW3682kLksM" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">9 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/UxVGfUBllTY" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">10 / 10</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/ZJBVxRh3kww" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+                          
+                          <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                          <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                      
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/amirathumb.png" style="width:100%" onclick="currentSlide(1)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/puckadkärlekthumb.jpg" style="width:100%" onclick="currentSlide(2)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/soppreceptet.jpg" style="width:100%" onclick="currentSlide(3)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/förklädetthumb.jpg" style="width:100%" onclick="currentSlide(4)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/attbossaenbitchthumb.jpg" style="width:100%" onclick="currentSlide(5)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/bulletsoverbroadwaythumb.jpg" style="width:100%" onclick="currentSlide(6)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/fairytailofnewyorkthumb.jpg" style="width:100%" onclick="currentSlide(7)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/påbettetthumb.jpg" style="width:100%" onclick="currentSlide(8)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/somnivillhadetthumb.jpg" style="width:100%" onclick="currentSlide(9)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="scenbilder/kinglearthumb.jpeg" style="width:100%" onclick="currentSlide(10)">
+                          </div>
+                        </div>
+                      </div>
+
+                </div>
+                <script>
+
+                        function openModal() {
+                            document.getElementById("myModal").style.display = "block";
+                        }
+
+                        function closeModal() {
+                            document.getElementById("myModal").style.display = "none";
+                        }
+
+                        var slideIndex = 1;
+                        showSlides(slideIndex);
+
+                        function plusSlides(n) {
+                            showSlides(slideIndex += n);
+                        }
+
+                        function currentSlide(n) {
+                            showSlides(slideIndex = n);
+                        }
+
+                        function showSlides(n) {
+                        var i;
+                        var slides = document.getElementsByClassName("mySlides");
+                        var dots = document.getElementsByClassName("demo");
+                        
+                        if (n > slides.length) {slideIndex = 1}
+                        if (n < 1) {slideIndex = slides.length}
+                        for (i = 0; i < slides.length; i++) {
+                            slides[i].style.display = "none";
+                        }
+                        for (i = 0; i < dots.length; i++) {
+                            dots[i].className = dots[i].className.replace(" active", "");
+                        }
+                        slides[slideIndex-1].style.display = "block";
+                        dots[slideIndex-1].className += " active";
+                        }
+
+                </script>
+
+            </div>
+        
+            <!-- jQuery -->
+            <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js'></script>
+                            
+            <!-- Gallery JS -->
+            <script src='gallery.js'></script>
+    
+            <script src="//cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+            <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+            <script>
+                
+                function openNav() {
+                  document.getElementById("myNav").style.height = "100%";
+                }
+
+                function closeNav() {
+                  document.getElementById("myNav").style.height = "0%";
+                }
+
+                    //Get the button
+                    var mybutton = document.getElementById("myBtn");
+    
+                    // When the user scrolls down 20px from the top of the document, show the button
+                    window.onscroll = function() {scrollFunction()};
+    
+                    function scrollFunction() {
+                    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                        mybutton.style.display = "block";
+                    } else {
+                        mybutton.style.display = "none";
+                    }
+                    }
+    
+                    // When the user clicks on the button, scroll to the top of the document
+                    function topFunction() {
+                    document.body.scrollTop = 0;
+                    document.documentElement.scrollTop = 0;
+                    }
+                    
+                    function toggleBilder() {
+                    var bilder = document.getElementById('scenbilder');
+                    var displaySetting = bilder.style.display;
+                    var bilderButton = document.getElementById('bilderButton');
+    
+                    var videor = document.getElementById('scenvideor');
+    
+                    if (displaySetting == 'block') {
+                        bilder.style.display = 'none';
+                        bilderButton.innerHTML = 'BILDER';
+                    }
+                    else {
+                        bilder.style.display = 'block';
+                        videor.style.display = 'none';
+                    }
+                }
+    
+                function toggleVideor() {
+                    var videor = document.getElementById('scenvideor');
+                    var displaySetting = videor.style.display;
+                    var videorButton = document.getElementById('videorButton');
+    
+                    var bilder = document.getElementById('scenbilder');
+    
+                    if (displaySetting == 'block') {
+                        videor.style.display = 'none';
+                        videorButton.innerHTML = 'VIDEOR';
+                    }
+                    else {
+                        videor.style.display = 'block';
+                        bilder.style.display = 'none';
+                    }
+                }
+            </script>
+    
+        </div>
+        <!-- //MAIN -->
+    
+    <div class="fix"></div>
+    
+    <!-- FOOTER -->
+    <div id="footer">
+
+        <div id="footericons">
+            <a href="https://www.facebook.com/plasticvoice">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm4.314-23.37l.572-3.741h-3.578V18.46c0-1.023.5-2.021 2.102-2.021h1.627v-3.186S27.561 13 26.149 13c-2.947 0-4.873 1.792-4.873 5.037v2.852H18v3.742h3.276v9.046a12.955 12.955 0 004.032 0v-9.046h3.006z"></path>
+                </svg>
+            </a>
+
+            <a href="https://twitter.com/voiceofnilsson">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm12.195-31.273a9.39 9.39 0 01-2.73.747 4.782 4.782 0 002.092-2.63 9.572 9.572 0 01-3.021 1.154 4.76 4.76 0 00-3.474-1.498 4.753 4.753 0 00-4.634 5.834 13.507 13.507 0 01-9.806-4.97 4.75 4.75 0 00-.644 2.39c0 1.648.838 3.105 2.116 3.956a4.766 4.766 0 01-2.156-.593v.059a4.755 4.755 0 003.818 4.661 4.77 4.77 0 01-2.152.082 4.772 4.772 0 004.444 3.304A9.547 9.547 0 0113 31.192a13.465 13.465 0 007.297 2.136c8.75 0 13.539-7.246 13.539-13.528a13.8 13.8 0 00-.014-.616 9.573 9.573 0 002.373-2.457z"></path>
+                </svg>
+            </a>
+
+            <a href="https://www.instagram.com/ansonic/">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm-.112-32.63c2.775 0 3.104.013 4.195.061 1.015.045 1.563.216 1.928.358.483.186.832.413 1.193.775.365.365.588.71.779 1.193.142.365.312.917.357 1.927.049 1.096.06 1.424.06 4.196 0 2.771-.011 3.104-.06 4.195-.045 1.015-.215 1.563-.357 1.928a3.212 3.212 0 01-.775 1.193c-.365.365-.71.588-1.193.779-.365.142-.917.312-1.927.357-1.096.049-1.425.06-4.196.06-2.772 0-3.104-.011-4.196-.06-1.014-.045-1.562-.215-1.927-.357a3.212 3.212 0 01-1.193-.775 3.255 3.255 0 01-.78-1.193c-.141-.365-.312-.917-.356-1.928-.05-1.095-.061-1.424-.061-4.195 0-2.772.012-3.104.06-4.196.045-1.014.216-1.562.358-1.927.186-.483.414-.832.775-1.193.365-.366.71-.589 1.193-.78.365-.141.917-.312 1.927-.357 1.092-.048 1.42-.06 4.196-.06zm0-1.87c-2.82 0-3.173.012-4.281.06-1.104.05-1.863.228-2.52.484a5.07 5.07 0 00-1.842 1.2 5.09 5.09 0 00-1.201 1.839c-.256.661-.434 1.416-.483 2.52-.049 1.112-.061 1.465-.061 4.285 0 2.82.012 3.173.06 4.28.05 1.104.228 1.863.484 2.52a5.07 5.07 0 001.2 1.843 5.078 5.078 0 001.839 1.197c.661.255 1.416.434 2.52.483 1.108.048 1.46.06 4.28.06 2.82 0 3.174-.012 4.282-.06 1.103-.05 1.862-.228 2.52-.483a5.078 5.078 0 001.838-1.197 5.078 5.078 0 001.197-1.838c.255-.662.434-1.417.483-2.52.048-1.108.06-1.461.06-4.281 0-2.82-.012-3.173-.06-4.281-.05-1.104-.228-1.863-.483-2.52a4.865 4.865 0 00-1.19-1.846 5.078 5.078 0 00-1.837-1.197c-.662-.256-1.417-.434-2.52-.483-1.112-.053-1.465-.065-4.285-.065zm0 5.052a5.337 5.337 0 00-5.336 5.336 5.337 5.337 0 005.336 5.336 5.337 5.337 0 005.336-5.336 5.337 5.337 0 00-5.336-5.336zm0 8.797a3.462 3.462 0 110-6.923 3.462 3.462 0 010 6.923zm6.792-9.008a1.246 1.246 0 10-2.491 0 1.246 1.246 0 002.491 0z"></path>
+                </svg>
+            </a>
+        </div>
+
+        <p class="kodtext">Skapad av Tora-Batol Alsaegh Björsson i samarbete med Andreas Nilsson</p>
+
+        <div id="footerright">
+            <p class="plasticvoice">Plastic Voice Productions AB &copy; 2024</p>
+        </div>
+
+    </div>
+    <!-- //FOOTER -->
+    
+    </body>

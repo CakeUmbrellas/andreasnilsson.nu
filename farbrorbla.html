@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+    
+<!-- HEAD -->
+    <head>
+        <meta charset=utf-8>
+        <title>Farbror Blå - Andreas Nilsson</title>
+        <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+        <link rel='stylesheet' 
+          type='text/css' 
+          href='andreasny.css'
+          rel= "icon" 
+          href="bilder/PlasticVoice-square-logo.ico">
+          <link rel='stylesheet' type='text/css' href='gallerystyle.css'>
+    </head>
+<!-- //HEAD -->
+
+
+<!-- BODY -->
+    <body>
+        
+        <!-- HEADER -->
+    <nav>   
+        <div class="logo">
+            <h4>Andreas Nilsson</h4>
+        </div>
+
+    <ul class="nav-links">
+        <li>
+            <a href="index.html">Hem</a>
+        </li>
+        
+        <li>
+            <a href="CV.html">CV</a>
+        </li>
+        
+        <li>
+            <a href="rostarbeten.html">Röstarbeten</a>
+        </li>
+        
+        <li>
+            <a href="omandreas.html">Om Andreas</a>
+        </li>
+
+        <li>
+            <a href="blogg.html">Då och nu</a>
+        </li>
+
+        <li>
+            <a href="ljudbild.html">Ljud & Bild</a>
+        </li>
+        
+        <li>
+            <a href="kontakt.html">Kontakt</a>
+        </li>
+    </ul>
+    
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+          <a href="index.html">Hem</a>
+          <a href="CV.html">CV</a>
+          <a href="rostarbeten.html">Röstarbeten</a>
+          <a href="omandreas.html">Om Andreas</a>
+          <a href="blogg.html">Då och Nu</a>
+          <a href="ljudbild.html">Ljud & Bild</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
+      </div>
+      
+      <span class="opennav"
+          onclick="openNav()">&#9776;
+      </span>
+
+    </nav>
+    <!-- //HEADER -->
+        
+        <!-- MAIN -->
+        <div id="blabody">
+
+            <button onclick="topFunction()" 
+                    id="myBtn" 
+                    title="Gå till toppen av sidan">Topp
+            </button>
+
+            <div class="baka">
+                <a href="ljudbild.html">
+                    <img id="tillbaka" src="bilder/backarrow.png">
+                </a>
+                <h1>Farbror Blå</h1>
+            </div>
+
+            <h3>Tryck på någon av kategorierna för att se mer</h3>
+
+            <div id="knappar">
+                <button onclick="toggleDisk()" 
+                        id="diskButton">DISKOGRAFI
+                </button>
+                <button onclick="toggleHistoria()" 
+                        id="historiaButton">HISTORIA
+                </button>
+                <button onclick="toggleBilder()" 
+                        id="bilderButton">BILDER
+                </button>
+                <button onclick="toggleVideor()" 
+                        id="videorButton">VIDEOR
+                </button>
+            </div>
+                
+            <div class="farbrorgalleri">
+                    
+                <div id="farbrorbilder">
+                    <div class="gallery">
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/image5 (2).jpeg" 
+                            data-src="farbrorbilder/image5 (2).jpeg" 
+                            data-image="farbrorbilder/image5 (2).jpeg" 
+                            data-title="Farbror Blå singel" 
+                            alt="Farbror Blå singel">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/image4 (1).jpeg" 
+                            data-src="farbrorbilder/image4 (1).jpeg" 
+                            data-image="farbrorbilder/image4 (1).jpeg" 
+                            data-title="Farbror Blå singel" 
+                            alt="Farbror Blå singel">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/image2 (1).jpeg" 
+                            data-src="farbrorbilder/image2 (1).jpeg" 
+                            data-image="farbrorbilder/image2 (1).jpeg" 
+                            data-title="Farbror Blå singel" 
+                            alt="Farbror Blå singel">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/image0 (1).jpeg" 
+                            data-src="farbrorbilder/image0 (1).jpeg" 
+                            data-image="farbrorbilder/image0 (1).jpeg" 
+                            data-title="Farbror Blå singel" 
+                            alt="Farbror Blå singel">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/image4.jpeg" 
+                            data-src="farbrorbilder/image4.jpeg" 
+                            data-image="farbrorbilder/image4.jpeg" 
+                            data-title="Farbror Blå singel" 
+                            alt="Farbror Blå singel">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/image0.jpeg" 
+                            data-src="farbrorbilder/image0.jpeg" 
+                            data-image="farbrorbilder/image0.jpeg" 
+                            data-title="Farbror Blå singel" 
+                            alt="Farbror Blå singel">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/image2.jpeg" 
+                            data-src="farbrorbilder/image2.jpeg" 
+                            data-image="farbrorbilder/image2.jpeg" 
+                            data-title="Farbror Blå singel" 
+                            alt="Farbror Blå singel">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/662404884.365575.jpg" 
+                            data-src="farbrorbilder/662404884.365575.jpg" 
+                            data-image="farbrorbilder/662404884.365575.jpg" 
+                            data-title="Inspelning av första plattan i Park Studios" 
+                            alt="Inspelning av första plattan i Park Studios">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/662404923.645392.jpg" 
+                            data-src="farbrorbilder/662404923.645392.jpg" 
+                            data-image="farbrorbilder/662404923.645392.jpg" 
+                            data-title="Inspelning av första plattan i Park Studios" 
+                            alt="Inspelning av första plattan i Park Studios">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/662404955.208021.jpg" 
+                            data-src="farbrorbilder/662404955.208021.jpg" 
+                            data-image="farbrorbilder/662404955.208021.jpg" 
+                            data-title="Inspelning av första plattan i Park Studios" 
+                            alt="Inspelning av första plattan i Park Studios">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/662404795.939336.jpg" 
+                            data-src="farbrorbilder/662404795.939336.jpg" 
+                            data-image="farbrorbilder/662404795.939336.jpg" 
+                            data-title="Inspelning av första plattan i Park Studios" 
+                            alt="Inspelning av första plattan i Park Studios">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/662404981.171373.jpg" 
+                            data-src="farbrorbilder/662404981.171373.jpg" 
+                            data-image="farbrorbilder/662404981.171373.jpg" 
+                            data-title="Inspelning av första plattan i Park Studios" 
+                            alt="Inspelning av första plattan i Park Studios">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/662405012.729327.jpg" 
+                            data-src="farbrorbilder/662405012.729327.jpg" 
+                            data-image="farbrorbilder/662405012.729327.jpg" 
+                            data-title="Inspelning av första plattan i Park Studios" 
+                            alt="Inspelning av första plattan i Park Studios">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå-Gröna Lund-.jpeg" 
+                            data-src="farbrorbilder/Farbror Blå-Gröna Lund-.jpeg" 
+                            data-image="farbrorbilder/Farbror Blå-Gröna Lund-.jpeg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå-Gröna Lund- (1).jpeg" 
+                            data-src="farbrorbilder/Farbror Blå-Gröna Lund- (1).jpeg" 
+                            data-image="farbrorbilder/Farbror Blå-Gröna Lund- (1).jpeg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå Foto Nilheimer2.jpg" 
+                            data-src="farbrorbilder/Farbror Blå Foto Nilheimer2.jpg" 
+                            data-image="farbrorbilder/Farbror Blå Foto Nilheimer2.jpg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå -Foto Lidemalm.jpg" 
+                            data-src="farbrorbilder/Farbror Blå -Foto Lidemalm.jpg" 
+                            data-image="farbrorbilder/Farbror Blå -Foto Lidemalm.jpg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå (1).jpeg" 
+                            data-src="farbrorbilder/Farbror Blå (1).jpeg" 
+                            data-image="farbrorbilder/Farbror Blå (1).jpeg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå (2) (1).jpeg" 
+                            data-src="farbrorbilder/Farbror Blå (2) (1).jpeg" 
+                            data-image="farbrorbilder/Farbror Blå (2) (1).jpeg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå.jpeg" 
+                            data-src="farbrorbilder/Farbror Blå.jpeg" 
+                            data-image="farbrorbilder/Farbror Blå.jpeg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå Foto Nilheimer.jpg" 
+                            data-src="farbrorbilder/Farbror Blå Foto Nilheimer.jpg" 
+                            data-image="farbrorbilder/Farbror Blå Foto Nilheimer.jpg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="farbrorbilder/Farbror Blå Foto Gehrke.jpg" 
+                            data-src="farbrorbilder/Farbror Blå Foto Gehrke.jpg" 
+                            data-image="farbrorbilder/Farbror Blå Foto Gehrke.jpg" 
+                            data-title="Farbror Blå" 
+                            alt="Farbror Blå">
+                            <div class="caption"><span>Farbror Blå</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="farbrorvideor">
+                            
+                            <div id="videorutor">
+                                <div class="videoimg">
+                                    <img src="bilder/taljebanden.jpeg" onclick="openModal();currentSlide(1)" class="thumb">
+                                    <p>Sö-täljebanden<br>Podd</p>
+                                </div>
+
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/duärmindrog1thumb.jpg" onclick="openModal();currentSlide(2)" class="thumb">
+                                    <p>Du är min drog<br>Musikvideo</p>
+                                </div>
+                                
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/snövitthumb.jpg" onclick="openModal();currentSlide(3)" class="thumb">
+                                    <p>Snövit<br>Musikvideo</p>
+                                </div>
+        
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/topgearthumb.jpg" onclick="openModal();currentSlide(4)" class="thumb">
+                                    <p>Det ska va' en riktig man i år<br>Live Top Gear</p>
+                                </div>
+        
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/såkandetgåthumb.jpg" onclick="openModal();currentSlide(5)" class="thumb">
+                                    <p>Så kan det gå<br>Live Trombon Södertälje</p>
+                                </div>
+        
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/fördinkärleksskullthumb.jpg" onclick="openModal();currentSlide(6)" class="thumb">
+                                    <p>För din kärleks skull<br>Live Trombon Södertälje</p>
+                                </div>
+        
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/moderjordthumb.jpg" onclick="openModal();currentSlide(7)" class="thumb">
+                                    <p>Moder jord<br>Live Trombon Södertälje</p>
+                                </div>
+        
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/robinsonthumb.jpg" onclick="openModal();currentSlide(8)" class="thumb">
+                                    <p>Robinson<br>Live Trombon Södertälje</p>
+                                </div>
+
+                                <div class="videoimg">
+                                    <img src="farbrorbilder/mellowandgreenthumb.jpg" onclick="openModal();currentSlide(9)" class="thumb">
+                                    <p>Du är min drog (Eng version)<br>Musikvideo</p>
+                                </div>
+        
+                            </div>
+        
+                            <div id="myModal" class="modal">
+                                <span class="close cursor" onclick="closeModal()">&times;</span>
+                                <div class="modal-content">
+                              
+                                  <div class="mySlides">
+                                    <div class="numbertext">1 / 9</div>
+                                    <iframe style="border-radius:1px" 
+                                    src="https://open.spotify.com/embed/episode/7tyAVbAS3f4OZC8WOIxM1v?utm_source=generator" 
+                                    width="100%" 
+                                    height="100%" 
+                                    frameBorder="0" 
+                                    allowfullscreen="" 
+                                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                                    loading="lazy">
+                                    </iframe>
+                                  </div>
+                                  
+                                    <div class="mySlides">
+                                    <div class="numbertext">2 / 9</div>
+                                    <a href="https://www.youtube.com/watch?v=Y_9vidIFCu0" target="_blank">
+                                        <img width="100%"
+                                             src="farbrorbilder/duärmindrog1play2.jpg">
+                                    </a>
+                                </div>
+                              
+                                  <div class="mySlides">
+                                    <div class="numbertext">3 / 9</div>
+                                    <a href="https://www.youtube.com/watch?v=lKwFG74fi6Y" target="_blank">
+                                        <img width="100%"
+                                             src="farbrorbilder/snövitplay.jpg">
+                                    </a>
+                                  </div>
+                              
+                                  <div class="mySlides">
+                                    <div class="numbertext">4 / 9</div>
+                                    <iframe width="100%"
+                                            src="https://www.youtube.com/embed/-7VykbmqEC4" 
+                                            title="YouTube video player" 
+                                            frameborder="0" 
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                    </iframe>
+                                  </div>
+                                  
+                                  <div class="mySlides">
+                                    <div class="numbertext">5 / 9</div>
+                                    <iframe width="100%"
+                                            src="https://www.youtube.com/embed/kndBwGLB4qU" 
+                                            title="YouTube video player" 
+                                            frameborder="0" 
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                    </iframe>
+                                  </div>
+        
+                                  <div class="mySlides">
+                                    <div class="numbertext">6 / 9</div>
+                                    <iframe width="100%"
+                                            src="https://www.youtube.com/embed/46TKaBVUCxw" 
+                                            title="YouTube video player" 
+                                            frameborder="0" 
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                    </iframe>
+                                  </div>
+        
+                                  <div class="mySlides">
+                                    <div class="numbertext">7 / 9</div>
+                                    <iframe width="100%"
+                                            src="https://www.youtube.com/embed/-vg1pgP1_cY" 
+                                            title="YouTube video player" 
+                                            frameborder="0" 
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                    </iframe>
+                                  </div>
+        
+                                  <div class="mySlides">
+                                    <div class="numbertext">8 / 9</div>
+                                    <iframe width="100%"
+                                            src="https://www.youtube.com/embed/x3jlANLCNwI" 
+                                            title="YouTube video player" 
+                                            frameborder="0" 
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                    </iframe>
+                                  </div>
+
+                                  <div class="mySlides">
+                                    <div class="numbertext">9 / 9</div>
+                                    <a href="https://www.youtube.com/watch?v=16WHw8R9Kzo" target="_blank">
+                                        <img width="100%"
+                                            alt="Du är min drog (Engelsk version) - musikvideo länk"
+                                            src="farbrorbilder/mellowandgreenplay.jpg">
+                                        </a>
+                                  </div>
+                                  
+                                  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                                  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                              
+                                  <div class="column">
+                                    <img class="demo cursor" src="bilder/taljebanden.jpeg" style="width:100%" onclick="currentSlide(1)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/duärmindrog1thumb.jpg" style="width:100%" onclick="currentSlide(2)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/snövitthumb.jpg" style="width:100%" onclick="currentSlide(3)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/topgearthumb.jpg" style="width:100%" onclick="currentSlide(4)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/såkandetgåthumb.jpg" style="width:100%" onclick="currentSlide(5)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/fördinkärleksskullthumb.jpg" style="width:100%" onclick="currentSlide(6)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/moderjordthumb.jpg" style="width:100%" onclick="currentSlide(7)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/robinsonthumb.jpg" style="width:100%" onclick="currentSlide(8)">
+                                  </div>
+                                  <div class="column">
+                                    <img class="demo cursor" src="farbrorbilder/mellowandgreenthumb.jpg" style="width:100%" onclick="currentSlide(9)">
+                                  </div>
+                                
+                                </div>
+                            </div>
+
+                </div>
+
+                <script>
+
+                    function openModal() {
+                        document.getElementById("myModal").style.display = "block";
+                    }
+
+                    function closeModal() {
+                        document.getElementById("myModal").style.display = "none";
+                    }
+
+                    var slideIndex = 1;
+                    showSlides(slideIndex);
+
+                    function plusSlides(n) {
+                        showSlides(slideIndex += n);
+                    }
+
+                    function currentSlide(n) {
+                        showSlides(slideIndex = n);
+                    }
+
+                    function showSlides(n) {
+                    var i;
+                    var slides = document.getElementsByClassName("mySlides");
+                    var dots = document.getElementsByClassName("demo");
+                    
+                    if (n > slides.length) {slideIndex = 1}
+                    if (n < 1) {slideIndex = slides.length}
+                    for (i = 0; i < slides.length; i++) {
+                        slides[i].style.display = "none";
+                    }
+                    for (i = 0; i < dots.length; i++) {
+                        dots[i].className = dots[i].className.replace(" active", "");
+                    }
+                    slides[slideIndex-1].style.display = "block";
+                    dots[slideIndex-1].className += " active";
+                    }
+
+                </script>
+
+                <div id="album">
+                    <div id="container">
+                        <h2>Utan Filter</h2>
+                        <img id="albumcover1" 
+                             src="diskografi/bilder/utanfilter_stor.jpg" 
+                             width="200" 
+                             height="200" 
+                             align="left" 
+                             border="1"/>
+                        
+                        <div id="albumtext1">
+                              <strong>1.</strong> 
+                              <a href="texter/fordinkarleksskull.html">F&ouml;r din k&auml;rleks skull</a> (3.20)<br>
+                              <strong>2.</strong> 
+                              <a href="texter/envackerdag.html">En vacker dag</a>  (3.05)<br>
+                              <strong>3.</strong> 
+                              <a href="texter/snovit.html">Sn&ouml;vit</a> (3.16)<br>
+                              <strong>4.</strong> 
+                              <a href="texter/ivantanstider.html">I v&auml;ntans tider</a> (3.57)<br>
+                              <strong>5.</strong> 
+                              <a href="texter/moderjord.html">Moder Jord</a> (4.41)<br>
+                              <strong>6.</strong> 
+                              <a href="texter/sakandetga.html">S&aring; kan det g&aring;</a> (3.57)<br>
+                              <strong>7.</strong> 
+                              <a href="texter/valfardsdesperados.html">V&auml;lf&auml;rdsdesperados</a> (4.04)<br>
+                              <strong>8.</strong> 
+                              <a href="texter/lebeman.html">Lebeman</a> (3.17)<br>
+                              <strong>9.</strong> 
+                              <a href="texter/03.00.html">03.00</a> (2.45)<br>
+                              <strong>10.</strong> 
+                              <a href="texter/semeninterora.html">Se men inte r&ouml;ra</a> (3.37)<br>
+                              <strong>11.</strong> 
+                              <a href="texter/detskavaenriktigmaniar.html">Det ska va' en riktig man i &aring;r</a> (3.18)<br>
+                              <strong>12.</strong> 
+                              <a href="texter/ensamidetbla.html">Ensam i det bl&aring;</a> (3.34)<br>
+                              <strong>13.</strong> 
+                              <a href="texter/springerivag.html">Springer iv&auml;g</a> (3.55)*<br>
+                              <br>
+                              <strong>Inspelad:</strong> 1990, 1991<br>
+                              <strong>Producerad av:</strong> Farbror Bl&aring;<br>
+                              <strong>Ljudtekniker:</strong> Hoffe Stannow<br>
+                              <strong>Utgiven p&aring;:</strong> LP (CUPOL 467933 1) och CD (CUPOL 467933 
+                              2)<br>
+                              <br>
+                            </div>
+                      <br>
+                      <br>
+                      <h2>Farbror Blå</h2>
+                      <img id="albumcover2" 
+                           src="diskografi/bilder/farbrorbla_stor.jpg" 
+                           alt="Omslag: Claes Chatillon-Winbergh, Foto: Peter Gehrke" 
+                           border="1">
+
+                      <div id="albumtext2">
+                              <strong>1.</strong> 
+                              <a href="texter/himlenkanvanta.html">Himlen kan v&auml;nta</a> (4.49)<br>
+                              <strong>2.</strong> 
+                              <a href="texter/duarmindrog.html">Du &auml;r min drog</a> (4.54)<br>
+                              <strong>3.</strong> 
+                              <a href="texter/ettstegtill.html">Ett steg till</a> (4.12)<br>
+                              <strong>4.</strong> 
+                              <a href="texter/parymmen.html">P&aring; rymmen</a> (3.54)<br>
+                              <strong>5.</strong> 
+                              <a href="texter/jagardinman.html">Jag &auml;r din man</a> (4.18)<br>
+                              <strong>6.</strong> 
+                              <a href="texter/uppochivag.html">Upp och iv&auml;g</a> (4.40)<br>
+                              <strong>7.</strong> 
+                              <a href="texter/villovagar.html">Villov&auml;gar</a> (4.17)<br>
+                              <strong>8.</strong> 
+                              <a href="texter/jaggarochdrommer.html">Jag g&aring;r och dr&ouml;mmer</a> (3.18)<br>
+                              <strong>9.</strong> 
+                              <a href="texter/robinson.html">Robinson</a> (3.53)<br>
+                              <strong>10.</strong> 
+                              <a href="texter/ensamaringen.html">Ensam &auml;r ingen</a> (3.33)<br>
+                              <strong>11.</strong> 
+                              <a href="texter/manoverbord.html">Man &ouml;verbord</a> (4.19)*<br>
+                              <strong>12.</strong> 
+                              <a href="texter/storstadscowboy.html">Storstadscowboy</a> (4.02)<br>
+                              <br>
+                              <strong>Inspelad:</strong> 1992<br>
+                              <strong>Producent:</strong> Henrik Janson<br>
+                              <strong>Ljudtekniker:</strong> Leif Allansson<br>
+                              <strong>Utgiven p&aring;:</strong> LP (CUPOL 471226 1) och CD (CUPOL 471226 
+                              2)<br>
+                              <br>
+                            *bonussp&aring;r, endast p&aring; cd + digitalt.
+                         </div>
+
+                      <br><br>
+
+                        <div id="singlar">
+                            <div class="bildtext">
+                            <img id="singel" 
+                            src="farbrorbilder/image4.jpeg" 
+                            alt="Singelomslag" 
+                            border="1">
+                            <p id="singelp"><strong>Snövit
+                            <br>P. Kvint - Sida A CS 1</strong></p>
+                            <img id="singel" 
+                            src="farbrorbilder/image2.jpeg" 
+                            alt="Singelomslag" 
+                            border="1">
+                            <p id="singelp"><strong>Det ska va' en riktig man i år
+                            <br>P. Kvint - Sida A CS 1</strong></p>
+                            <img id="singel"
+                            src="farbrorbilder/image0.jpeg"
+                            alt="Singelomslag"
+                            border="1">
+                            <p id="singelp"><strong>Ensam i det blå
+                            <br>P. Kvint, A. Nilsson - Sida A CS 4</strong></p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="fbhis">
+                    <p class="lattext">Farbror Blå föddes ur coverbandet Dogberry Blues Band som spelade blues, 
+                    rock och soul. Medlemmar var Andreas Nilsson -sång, Peter Kvint -Gitarr, 
+                    Ulf Eliasson (fd Carlsson) -Gitarr, Måns Eriksson -Trummor, Göran Hovmark -Bas 
+                    och Thomas Adolfsson -Piano, orgel.
+                    <br>
+                    <br>Fyra i bandet skrev musik och när låtarna summerades inför att uppsöka ett 
+                    skivbolag fanns ett trettiotal att välja mellan. Skivkontrakt skrevs hösten 
+                    1989 med CBS (sen uppköpt av SONY) och plattorna gavs ut på den återupplivade 
+                    etiketten CUPOL. Den första singeln släpptes 1990 och blev ’Det ska va’ en riktig man i år’. 
+                    Den första LP’n gavs namnet ’Farbror Blå Utan Filter’ och var en poppig platta 
+                    på svenska som producerades av bandet med Hoffe Stannow som tekniker. Den andra
+                    hette rätt och slätt ’Farbror Blå’ och fick ett mer pop-rockigt sound med Henrik
+                    Jansson som producent och med Leif Allansson bakom spakarna. Det blev flertalet turnéer 
+                    och medverkan i olika musikprogram på TV och några låtar spelades väldigt frekvent 
+                    på radiostationerna. Den största hiten var ’Du är min drog’. 
+                    <br>Viljorna drog åt olika håll och bandet upplöstes 1994. 
+                    <br>
+                    <br>En re-union har det blivit. Hösten 2010 återförenades alla utom en för ett 20-årsjubileum, 
+                    en riktig trip down memory lane på Trombon i Södertälje. De flesta av bandmedlemmarna
+                    håller på ett eller annat sätt fortfarande på med musik.</p>
+                </div>
+
+            </div>
+        </div>
+                
+            <!-- jQuery -->
+            <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js'></script>
+                            
+            <!-- Gallery JS -->
+            <script src='gallery.js'></script>
+    
+            <script src="//cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+            <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+            <script>
+                
+                function openNav() {
+                    document.getElementById("myNav").style.height = "100%";
+                }
+                    
+                function closeNav() {
+                    document.getElementById("myNav").style.height = "0%";
+                }
+                
+                //Get the button
+                var mybutton = document.getElementById("myBtn");
+    
+                // When the user scrolls down 20px from the top of the document, show the button
+                window.onscroll = function() {scrollFunction()};
+    
+                function scrollFunction() {
+                    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                        mybutton.style.display = "block";
+                    } else {
+                        mybutton.style.display = "none";
+                    }
+                }
+    
+                // When the user clicks on the button, scroll to the top of the document
+                function topFunction() {
+                    document.body.scrollTop = 0;
+                    document.documentElement.scrollTop = 0;
+                }
+                    
+                function toggleBilder() {
+                    var bilder = document.getElementById('farbrorbilder');
+                    var displaySetting = bilder.style.display;
+                    var bilderButton = document.getElementById('bilderButton');
+    
+                    var videor = document.getElementById('farbrorvideor');
+                    var disk = document.getElementById('container');
+                    var hist = document.getElementById('fbhis');
+    
+                    if (displaySetting == 'block') {
+                        bilder.style.display = 'none';
+                        bilderButton.innerHTML = 'BILDER';
+                    }
+                    else {
+                        bilder.style.display = 'block';
+                        videor.style.display = 'none';
+                        disk.style.display = 'none';
+                        hist.style.display = 'none';
+                    }
+                }
+    
+                function toggleVideor() {
+                    var videor = document.getElementById('farbrorvideor');
+                    var displaySetting = videor.style.display;
+                    var videorButton = document.getElementById('videorButton');
+    
+                    var bilder = document.getElementById('farbrorbilder');
+                    var disk = document.getElementById('container');
+                    var hist = document.getElementById('fbhis');
+    
+                    if (displaySetting == 'block') {
+                        videor.style.display = 'none';
+                        videorButton.innerHTML = 'VIDEOR';
+                    }
+                    else {
+                        videor.style.display = 'block';
+                        bilder.style.display = 'none';
+                        disk.style.display = 'none';
+                        hist.style.display = 'none';
+                    }
+                }
+
+                function toggleDisk() {
+                    var disk = document.getElementById('container');
+                    var displaySetting = disk.style.display;
+                    var diskButton = document.getElementById('diskButton');
+    
+                    var bilder = document.getElementById('farbrorbilder');
+                    var videor = document.getElementById('farbrorvideor');
+                    var hist = document.getElementById('fbhis');
+
+                    if (displaySetting == 'block') {
+                        disk.style.display = 'none';
+                        diskButton.innerHTML = 'DISKOGRAFI';
+                    }
+                    else {
+                        disk.style.display = 'block';
+                        bilder.style.display = 'none';
+                        videor.style.display = 'none';
+                        hist.style.display = 'none';
+                    }
+                }
+
+                function toggleHistoria() {
+                    var hist = document.getElementById('fbhis');
+                    var displaySetting = hist.style.display;
+                    var historiaButton = document.getElementById('historiaButton');
+    
+                    var bilder = document.getElementById('farbrorbilder');
+                    var videor = document.getElementById('farbrorvideor');
+                    var disk = document.getElementById('container');
+
+                    if (displaySetting == 'block') {
+                        hist.style.display = 'none';
+                        historiaButton.innerHTML = 'HISTORIA';
+                    }
+                    else {
+                        hist.style.display = 'block';
+                        bilder.style.display = 'none';
+                        videor.style.display = 'none';
+                        disk.style.display = 'none';
+                    }
+                }
+            </script>
+    
+        </div>
+        <!-- //MAIN -->
+    
+    <div class="fix"></div>
+    
+    <!-- FOOTER -->
+    <div id="footer">
+
+        <div id="footericons">
+            <a href="https://www.facebook.com/plasticvoice">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm4.314-23.37l.572-3.741h-3.578V18.46c0-1.023.5-2.021 2.102-2.021h1.627v-3.186S27.561 13 26.149 13c-2.947 0-4.873 1.792-4.873 5.037v2.852H18v3.742h3.276v9.046a12.955 12.955 0 004.032 0v-9.046h3.006z"></path>
+                </svg>
+            </a>
+
+            <a href="https://twitter.com/voiceofnilsson">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm12.195-31.273a9.39 9.39 0 01-2.73.747 4.782 4.782 0 002.092-2.63 9.572 9.572 0 01-3.021 1.154 4.76 4.76 0 00-3.474-1.498 4.753 4.753 0 00-4.634 5.834 13.507 13.507 0 01-9.806-4.97 4.75 4.75 0 00-.644 2.39c0 1.648.838 3.105 2.116 3.956a4.766 4.766 0 01-2.156-.593v.059a4.755 4.755 0 003.818 4.661 4.77 4.77 0 01-2.152.082 4.772 4.772 0 004.444 3.304A9.547 9.547 0 0113 31.192a13.465 13.465 0 007.297 2.136c8.75 0 13.539-7.246 13.539-13.528a13.8 13.8 0 00-.014-.616 9.573 9.573 0 002.373-2.457z"></path>
+                </svg>
+            </a>
+
+            <a href="https://www.instagram.com/ansonic/">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm-.112-32.63c2.775 0 3.104.013 4.195.061 1.015.045 1.563.216 1.928.358.483.186.832.413 1.193.775.365.365.588.71.779 1.193.142.365.312.917.357 1.927.049 1.096.06 1.424.06 4.196 0 2.771-.011 3.104-.06 4.195-.045 1.015-.215 1.563-.357 1.928a3.212 3.212 0 01-.775 1.193c-.365.365-.71.588-1.193.779-.365.142-.917.312-1.927.357-1.096.049-1.425.06-4.196.06-2.772 0-3.104-.011-4.196-.06-1.014-.045-1.562-.215-1.927-.357a3.212 3.212 0 01-1.193-.775 3.255 3.255 0 01-.78-1.193c-.141-.365-.312-.917-.356-1.928-.05-1.095-.061-1.424-.061-4.195 0-2.772.012-3.104.06-4.196.045-1.014.216-1.562.358-1.927.186-.483.414-.832.775-1.193.365-.366.71-.589 1.193-.78.365-.141.917-.312 1.927-.357 1.092-.048 1.42-.06 4.196-.06zm0-1.87c-2.82 0-3.173.012-4.281.06-1.104.05-1.863.228-2.52.484a5.07 5.07 0 00-1.842 1.2 5.09 5.09 0 00-1.201 1.839c-.256.661-.434 1.416-.483 2.52-.049 1.112-.061 1.465-.061 4.285 0 2.82.012 3.173.06 4.28.05 1.104.228 1.863.484 2.52a5.07 5.07 0 001.2 1.843 5.078 5.078 0 001.839 1.197c.661.255 1.416.434 2.52.483 1.108.048 1.46.06 4.28.06 2.82 0 3.174-.012 4.282-.06 1.103-.05 1.862-.228 2.52-.483a5.078 5.078 0 001.838-1.197 5.078 5.078 0 001.197-1.838c.255-.662.434-1.417.483-2.52.048-1.108.06-1.461.06-4.281 0-2.82-.012-3.173-.06-4.281-.05-1.104-.228-1.863-.483-2.52a4.865 4.865 0 00-1.19-1.846 5.078 5.078 0 00-1.837-1.197c-.662-.256-1.417-.434-2.52-.483-1.112-.053-1.465-.065-4.285-.065zm0 5.052a5.337 5.337 0 00-5.336 5.336 5.337 5.337 0 005.336 5.336 5.337 5.337 0 005.336-5.336 5.337 5.337 0 00-5.336-5.336zm0 8.797a3.462 3.462 0 110-6.923 3.462 3.462 0 010 6.923zm6.792-9.008a1.246 1.246 0 10-2.491 0 1.246 1.246 0 002.491 0z"></path>
+                </svg>
+            </a>
+        </div>
+
+        <p class="kodtext">Skapad av Tora-Batol Alsaegh Björsson i samarbete med Andreas Nilsson</p>
+
+        <div id="footerright">
+            <p class="plasticvoice">Plastic Voice Productions AB &copy; 2025</p>
+        </div>
+
+    </div>
+    <!-- //FOOTER -->
+    
+    </body>

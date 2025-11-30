@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+    
+<!-- HEAD -->
+    <head>
+        <meta charset=utf-8>
+        <title>TV - Andreas Nilsson</title>
+        <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+        <link rel='stylesheet' 
+          type='text/css' 
+          href='andreasny.css'>
+          <link rel= "icon" 
+              type="image/x-icon"
+              href="bilder/icon.png">
+          <link rel='stylesheet' type='text/css' href='gallerystyle.css'>
+    </head>
+<!-- //HEAD -->
+
+
+<!-- BODY -->
+    <body>
+        
+        <!-- HEADER -->
+    <nav>   
+        <div class="logo">
+            <h4>Andreas Nilsson</h4>
+        </div>
+
+    <ul class="nav-links">
+        <li>
+            <a href="index.html">Hem</a>
+        </li>
+        
+        <li>
+            <a href="CV.html">CV</a>
+        </li>
+        
+        <li>
+            <a href="rostarbeten.html">Röstarbeten</a>
+        </li>
+        
+        <li>
+            <a href="omandreas.html">Om Andreas</a>
+        </li>
+
+        <li>
+            <a href="blogg.html">Då och nu</a>
+        </li>
+
+        <li>
+            <a href="ljudbild.html">Ljud & Bild</a>
+        </li>
+        
+        <li>
+            <a href="kontakt.html">Kontakt</a>
+        </li>
+    </ul>
+    
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+          <a href="index.html">Hem</a>
+          <a href="CV.html">CV</a>
+          <a href="rostarbeten.html">Röstarbeten</a>
+          <a href="omandreas.html">Om Andreas</a>
+          <a href="blogg.html">Då och Nu</a>
+          <a href="ljudbild.html">Ljud & Bild</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
+      </div>
+      
+      <span class="opennav"
+          onclick="openNav()">&#9776;
+      </span>
+      
+    </nav>
+    <!-- //HEADER -->
+        
+        <!-- MAIN -->
+        <div id="tvbody">
+
+            <button onclick="topFunction()" 
+                    id="myBtn" 
+                    title="Gå till toppen av sidan">Topp
+            </button>
+
+            <div class="baka">
+                <a href="ljudbild.html">
+                    <img id="tillbaka" src="bilder/backarrow.png">
+                </a>
+                <h1>TV</h1>
+            </div>
+
+            <h3>Tryck på någon av kategorierna för att se mer</h3>
+
+            <div id="knappar">
+                <button onclick="toggleBilder()" id="bilderButton">BILDER</button>
+                <button onclick="toggleVideor()" id="videorButton">VIDEOR</button>
+            </div>
+                
+            <div class="tvgalleri">
+                    
+                <div id="tvbilder">
+                    <div class="gallery">
+                      <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/IMG_0186[1].jpg" 
+                            data-src="tvbilder/IMG_0186[1].jpg" 
+                            data-image="tvbilder/IMG_0186[1].jpg" 
+                            data-title="SVT Morgonstudion - 2025" 
+                            alt="SVT Morgonstudion - 2025">
+                            <div class="caption"><span>SVT Morgonstudion - 2025</span></div>
+                        </div>
+                      <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/IMG_0187(1).jpg" 
+                            data-src="tvbilder/IMG_0187(1).jpg" 
+                            data-image="tvbilder/IMG_0187(1).jpg" 
+                            data-title="SVT Morgonstudion - 2025" 
+                            alt="SVT Morgonstudion - 2025">
+                            <div class="caption"><span>SVT Morgonstudion - 2025</span></div>
+                        </div>  
+                      <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Allsång på Skansen-20163.jpg.jpg" 
+                            data-src="tvbilder/Allsång på Skansen-20163.jpg" 
+                            data-image="tvbilder/Allsång på Skansen-20163.jpg" 
+                            data-title="Allsång på Skansen - 2016" 
+                            alt="Allsång på Skansen - 2016">
+                            <div class="caption"><span>Allsång på Skansen - 2016</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Allsång på Skansen-20182.jpg" 
+                            data-src="tvbilder/Allsång på Skansen-20182.jpg" 
+                            data-image="tvbilder/Allsång på Skansen-20182.jpg" 
+                            data-title="Allsång på Skansen - 2018" 
+                            alt="Allsång på Skansen - 2018">
+                            <div class="caption"><span>Allsång på Skansen - 2018</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Allsång på Skansen- 2019.jpeg" 
+                            data-src="tvbilder/Allsång på Skansen- 2019.jpeg" 
+                            data-image="tvbilder/Allsång på Skansen- 2019.jpeg" 
+                            data-title="Allsång på Skansen - 2019" 
+                            alt="Allsång på Skansen - 2019">
+                            <div class="caption"><span>Allsång på Skansen - 2019</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Allsång på Skansen-2021.jpeg" 
+                            data-src="tvbilder/Allsång på Skansen-2021.jpeg" 
+                            data-image="tvbilder/Allsång på Skansen-2021.jpeg" 
+                            data-title="Allsång på Skansen - 2021" 
+                            alt="Allsång på Skansen - 2021">
+                            <div class="caption"><span>Allsång på Skansen - 2021</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Amira Time-2016.jpeg" 
+                            data-src="tvbilder/Amira Time-2016.jpeg" 
+                            data-image="tvbilder/Amira Time-2016.jpeg" 
+                            data-title="Amira Time UR - 2016" 
+                            alt="Amira Time UR - 2016">
+                            <div class="caption"><span>Amira Time UR</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Bjornes.jpg" 
+                            data-src="tvbilder/Bjornes.jpg" 
+                            data-image="tvbilder/Bjornes.jpg" 
+                            data-title="Björnes Magasin - 1991" 
+                            alt="Björnes Magasin - 1991">
+                            <div class="caption"><span>Björnes Magasin</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Doobidoo-2006.jpeg" 
+                            data-src="tvbilder/Doobidoo-2006.jpeg" 
+                            data-image="tvbilder/Doobidoo-2006.jpeg" 
+                            data-title="Doobidoo - 2006" 
+                            alt="Doobidoo - 2006">
+                            <div class="caption"><span>Doobidoo - 2006</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Tysk reklamfilm-2012.jpeg" 
+                            data-src="tvbilder/Tysk reklamfilm-2012.jpeg" 
+                            data-image="tvbilder/Tysk reklamfilm-2012.jpeg" 
+                            data-title="Edeka - Tysk reklam - 2012" 
+                            alt="Edeka - Tysk reklam - 2012">
+                            <div class="caption"><span>Edeka - Tysk reklam</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/En unge till-2006.jpg.jpeg" 
+                            data-src="tvbilder/En unge till-2006.jpg.jpeg" 
+                            data-image="tvbilder/En unge till-2006.jpg.jpeg" 
+                            data-title="En unge till - 2006" 
+                            alt="En unge till - 2006">
+                            <div class="caption"><span>En unge till</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/PRESSBILD FHV.jpg" 
+                            data-src="tvbilder/PRESSBILD FHV.jpg" 
+                            data-image="tvbilder/PRESSBILD FHV.jpg" 
+                            data-title="Fredag Hela Veckan - 2007" 
+                            alt="Fredag Hela Veckan - 2007">
+                            <div class="caption"><span>Fredag Hela Veckan</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Fröken Frimans krig-2017 (1).jpeg" 
+                            data-src="tvbilder/Fröken Frimans krig-2017 (1).jpeg" 
+                            data-image="tvbilder/Fröken Frimans krig-2017 (1).jpeg" 
+                            data-title="Fröken Frimans krig - 2017" 
+                            alt="Fröken Frimans krig - 2017">
+                            <div class="caption"><span>Fröken Frimans krig</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Fröken Frimans krig-2017.jpeg" 
+                            data-src="tvbilder/Fröken Frimans krig-2017.jpeg" 
+                            data-image="tvbilder/Fröken Frimans krig-2017.jpeg" 
+                            data-title="Fröken Frimans krig - 2017 (17)" 
+                            alt="Fröken Frimans krig - 2017">
+                            <div class="caption"><span>Fröken Frimans krig</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Hotell Kantarell-Ivan--2003.jpeg" 
+                            data-src="tvbilder/Hotell Kantarell-Ivan--2003.jpeg" 
+                            data-image="tvbilder/Hotell Kantarell-Ivan--2003.jpeg" 
+                            data-title="Hotell Kantarell - 2010" 
+                            alt="Hotell Kantarell - 2010">
+                            <div class="caption"><span>Hotell Kantarell</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Lisas sagoshow 121.jpg" 
+                            data-src="tvbilder/Lisas sagoshow 121.jpg" 
+                            data-image="tvbilder/Lisas sagoshow 121.jpg" 
+                            data-title="Lisas sagoshow - 2007" 
+                            alt="Lisas sagoshow - 2007">
+                            <div class="caption"><span>Lisas sagoshow</span></div>
+                        </div>
+                        <div class="gallery-item item-3x2">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Reklam för Pantamera-2014.jpeg" 
+                            data-src="tvbilder/Reklam för Pantamera-2014.jpeg" 
+                            data-image="tvbilder/Reklam för Pantamera-2014.jpeg" 
+                            data-title="Pantamera Reklam - 2014" 
+                            alt="Pantamera Reklam - 2014">
+                            <div class="caption"><span>Pantamera Reklam</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/STHLM.png" 
+                            data-src="tvbilder/STHLM.png" 
+                            data-image="tvbilder/STHLM.png" 
+                            data-title="STHLM - 2007" 
+                            alt="STHLM - 2007">
+                            <div class="caption"><span>STHLM</span></div>
+                        </div>
+                        <div class="gallery-item item-8x5">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/Så ska det låta-2005.png" 
+                            data-src="tvbilder/Så ska det låta-2005.png" 
+                            data-image="tvbilder/Så ska det låta-2005.png" 
+                            data-title="Så ska det låta - 2005" 
+                            alt="Så ska det låta - 2005">
+                            <div class="caption"><span>Så ska det låta - 2005</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/ZTV-Intervju med BB King-1991.jpeg" 
+                            data-src="tvbilder/ZTV-Intervju med BB King-1991.jpeg" 
+                            data-image="tvbilder/ZTV-Intervju med BB King-1991.jpeg" 
+                            data-title="ZTV-intervju med BB King - 1991" 
+                            alt="ZTV-intervju med BB King - 1991">
+                            <div class="caption"><span>ZTV-intervju med BB King - 1991</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="tvbilder/ZTV-Intervju med Neville Brothers-1991.jpeg" 
+                            data-src="tvbilder/ZTV-Intervju med Neville Brothers-1991.jpeg" 
+                            data-image="tvbilder/ZTV-Intervju med Neville Brothers-1991.jpeg" 
+                            data-title="ZTV-intervju med Neville Brothers - 1991" 
+                            alt="ZTV-intervju med Neville Brothers - 1991">
+                            <div class="caption"><span>ZTV-intervju med Neville Brothers - 1991</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tvvideor">
+                    
+                    <div id="videorutor">
+                        <div class="videoimg">
+                            <img src="tvbilder/En unge till-2006.jpeg" onclick="openModal();currentSlide(1)" class="thumb">
+                            <p>En unge till<br>Agaton Film</p>
+                        </div>
+                        
+                        <div class="videoimg">
+                            <img src="tvbilder/revolverthumb.jpg" onclick="openModal();currentSlide(2)" class="thumb">
+                            <p>Revolver - <br>Ambition Granskning</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/björnesmagasinthumb.jpg" onclick="openModal();currentSlide(3)" class="thumb">
+                            <p>Björnes Magasin<br>SVT</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/gästermedgesterthumb.jpg" onclick="openModal();currentSlide(4)" class="thumb">
+                            <p>Gester med gester<br>SVT</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/pantamerathumb.jpg" onclick="openModal();currentSlide(5)" class="thumb">
+                            <p>Pantamera<br>Reklamfilm</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/edekathumb.jpg" onclick="openModal();currentSlide(6)" class="thumb">
+                            <p>Edeka<br>Tysk reklamfilm</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/ifthumb.jpg" onclick="openModal();currentSlide(7)" class="thumb">
+                            <p>IF<br>Reklamfilm</p>
+                          </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/askungenthumb.jpg" onclick="openModal();currentSlide(8)" class="thumb">
+                            <p>Askungen<br>Lisas sagoshow</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/mywaythumb.jpg" onclick="openModal();currentSlide(9)" class="thumb">
+                            <p>My way<br>Sing-a-long</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/såskadetlåta2005thumb.png" onclick="openModal();currentSlide(10)" class="thumb">
+                            <p>Smoke on the water<br>Så ska det låta</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/söderkismedleythumb.jpg" onclick="openModal();currentSlide(11)" class="thumb">
+                            <p>Söderkis medley<br>Allsång på Skansen</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/omjagvorehomothumb.jpg" onclick="openModal();currentSlide(12)" class="thumb">
+                            <p>Om jag vore homo<br>Allsång på Skansen</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/trenderdel1thumb.jpg" onclick="openModal();currentSlide(13)" class="thumb">
+                            <p>Trender Del 1<br>Kristallen 2011</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/trenderdel2thumb.jpg" onclick="openModal();currentSlide(14)" class="thumb">
+                            <p>Trender Del 2<br>Kristallen 2011</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/debattthumb.jpg" onclick="openModal();currentSlide(15)" class="thumb">
+                            <p>Debatt<br>Fredag hela veckan</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/vanveeterenthumb1.jpg" onclick="openModal();currentSlide(16)" class="thumb">
+                            <p>Vet Veeteren<br>Fredag hela veckan</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/paulhowardthumb.png" onclick="openModal();currentSlide(17)" class="thumb">
+                            <p>80-talssyntharen<br>Fredag hela veckan</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/foppathumb.jpg" onclick="openModal();currentSlide(18)" class="thumb">
+                            <p>Peter "Foppa" Forsberg<br>Fredag hela veckan</p>
+                        </div>
+
+                        <div class="videoimg">
+                            <img src="tvbilder/mariepicassothumb.jpg" onclick="openModal();currentSlide(19)" class="thumb">
+                            <p>Marie Picasso konferens<br>Fredag hela veckan</p>
+                        </div>
+                    </div>
+
+
+                    <div id="myModal" class="modal">
+                        <span class="close cursor" onclick="closeModal()">&times;</span>
+                        <div class="modal-content">
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">1 / 19</div>
+                            <iframe width="100%" 
+                                    title="vimeo-player" 
+                                    src="https://player.vimeo.com/video/217382218?h=3fe666febd" 
+                                    frameborder="0" 
+                                    allowfullscreen>
+                            </iframe>
+                          </div>
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">2 / 19</div>
+                            <iframe width="100%" 
+                                    src="https://www.youtube.com/embed/videoseries?list=PLy_SCP7Dg7tFulzARQaMzss4G9vFu6Zo1" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">3 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/xZQ-i06UPJ4" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+                          
+                          <div class="mySlides">
+                            <div class="numbertext">4 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/cWYQkLCWN4c" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">5 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/7UJQGWJIFfo" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">6 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/jheP5IQI7AM" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">7 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/RIycTmGxLEk" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">8 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/zvGx7dH6S8s" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">9 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/n9j8gHVoX3Y" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">10 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/wGx4qOk5gsg" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">11 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/VHLtJSuyFew" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">12 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/18IXUM4fnb4" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">13 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/JVq8r8l9gkk" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">14 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/aLmX6Qi_LhA" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">15 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/2jDWdZDczLI" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">16 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/AgvYCXC6azs" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">17 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/boHnsc7BI_Y" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">18 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/x5Hpb_Qr3Xo" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+
+                          <div class="mySlides">
+                            <div class="numbertext">19 / 19</div>
+                            <iframe width="100%"
+                                    src="https://www.youtube.com/embed/d7zY7In9ib8" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                        </div>
+                          
+                          <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                          <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                      
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/En unge till-2006.jpeg" style="width:100%" onclick="currentSlide(1)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/revolverthumb.jpg" style="width:100%" onclick="currentSlide(2)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/björnesmagasinthumb.jpg" style="width:100%" onclick="currentSlide(3)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/gästermedgesterthumb.jpg" style="width:100%" onclick="currentSlide(4)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/pantamerathumb.jpg" style="width:100%" onclick="currentSlide(5)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/edekathumb.jpg" style="width:100%" onclick="currentSlide(6)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/ifthumb.jpg" style="width:100%" onclick="currentSlide(7)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/askungenthumb.jpg" style="width:100%" onclick="currentSlide(8)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/mywaythumb.jpg" style="width:100%" onclick="currentSlide(9)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/såskadetlåta2005thumb.png" style="width:100%" onclick="currentSlide(10)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/söderkismedleythumb.jpg" style="width:100%" onclick="currentSlide(11)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/omjagvorehomothumb.jpg" style="width:100%" onclick="currentSlide(12)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/trenderdel1thumb.jpg" style="width:100%" onclick="currentSlide(13)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/trenderdel2thumb.jpg" style="width:100%" onclick="currentSlide(14)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/debattthumb.jpg" style="width:100%" onclick="currentSlide(15)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/vanveeterenthumb1.jpg" style="width:100%" onclick="currentSlide(16)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/paulhowardthumb.png" style="width:100%" onclick="currentSlide(17)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/foppathumb.jpg" style="width:100%" onclick="currentSlide(18)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="tvbilder/mariepicassothumb.jpg" style="width:100%" onclick="currentSlide(19)">
+                          </div>
+                        </div>
+                      </div>
+                </div>
+
+                <script>
+
+                    function openModal() {
+                        document.getElementById("myModal").style.display = "block";
+                    }
+
+                    function closeModal() {
+                        document.getElementById("myModal").style.display = "none";
+                    }
+
+                    var slideIndex = 1;
+                    showSlides(slideIndex);
+
+                    function plusSlides(n) {
+                        showSlides(slideIndex += n);
+                    }
+
+                    function currentSlide(n) {
+                        showSlides(slideIndex = n);
+                    }
+
+                    function showSlides(n) {
+                    var i;
+                    var slides = document.getElementsByClassName("mySlides");
+                    var dots = document.getElementsByClassName("demo");
+                    
+                    if (n > slides.length) {slideIndex = 1}
+                    if (n < 1) {slideIndex = slides.length}
+                    for (i = 0; i < slides.length; i++) {
+                        slides[i].style.display = "none";
+                    }
+                    for (i = 0; i < dots.length; i++) {
+                        dots[i].className = dots[i].className.replace(" active", "");
+                    }
+                    slides[slideIndex-1].style.display = "block";
+                    dots[slideIndex-1].className += " active";
+                    }
+
+                </script>
+
+            </div>
+            
+            <!-- jQuery -->
+            <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js'></script>
+                        
+            <!-- Gallery JS -->
+            <script src='gallery.js'></script>
+
+            <script src="//cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+            <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+            <script>
+                function openNav() {
+                  document.getElementById("myNav").style.height = "100%";
+                }
+
+                function closeNav() {
+                  document.getElementById("myNav").style.height = "0%";
+                }
+
+                //Get the button
+                var mybutton = document.getElementById("myBtn");
+
+                // When the user scrolls down 20px from the top of the document, show the button
+                window.onscroll = function() {scrollFunction()};
+
+                function scrollFunction() {
+                if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                    mybutton.style.display = "block";
+                } else {
+                    mybutton.style.display = "none";
+                }
+                }
+
+                // When the user clicks on the button, scroll to the top of the document
+                function topFunction() {
+                document.body.scrollTop = 0;
+                document.documentElement.scrollTop = 0;
+                }
+                
+                function toggleBilder() {
+                var bilder = document.getElementById('tvbilder');
+                var displaySetting = bilder.style.display;
+                var bilderButton = document.getElementById('bilderButton');
+
+                var videor = document.getElementById('tvvideor');
+
+                if (displaySetting == 'block') {
+                    bilder.style.display = 'none';
+                    bilderButton.innerHTML = 'BILDER';
+                }
+                else {
+                    bilder.style.display = 'block';
+                    videor.style.display = 'none';
+                }
+            }
+
+            function toggleVideor() {
+                var videor = document.getElementById('tvvideor');
+                var displaySetting = videor.style.display;
+                var videorButton = document.getElementById('videorButton');
+
+                var bilder = document.getElementById('tvbilder');
+
+                if (displaySetting == 'block') {
+                    videor.style.display = 'none';
+                    videorButton.innerHTML = 'VIDEOR';
+                }
+                else {
+                    videor.style.display = 'block';
+                    bilder.style.display = 'none';
+                }
+            }
+            </script>
+
+    </div>
+    <!-- //MAIN -->
+
+<div class="fix"></div>
+
+<!-- FOOTER -->
+<div id="footer">
+
+  <div id="footericons">
+      <a href="https://www.facebook.com/plasticvoice">
+          <svg viewBox="0 0 48 48">
+              <path fill="#FFF" 
+                  d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm4.314-23.37l.572-3.741h-3.578V18.46c0-1.023.5-2.021 2.102-2.021h1.627v-3.186S27.561 13 26.149 13c-2.947 0-4.873 1.792-4.873 5.037v2.852H18v3.742h3.276v9.046a12.955 12.955 0 004.032 0v-9.046h3.006z"></path>
+          </svg>
+      </a>
+
+      <a href="https://twitter.com/voiceofnilsson">
+          <svg viewBox="0 0 48 48">
+              <path fill="#FFF" 
+                  d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm12.195-31.273a9.39 9.39 0 01-2.73.747 4.782 4.782 0 002.092-2.63 9.572 9.572 0 01-3.021 1.154 4.76 4.76 0 00-3.474-1.498 4.753 4.753 0 00-4.634 5.834 13.507 13.507 0 01-9.806-4.97 4.75 4.75 0 00-.644 2.39c0 1.648.838 3.105 2.116 3.956a4.766 4.766 0 01-2.156-.593v.059a4.755 4.755 0 003.818 4.661 4.77 4.77 0 01-2.152.082 4.772 4.772 0 004.444 3.304A9.547 9.547 0 0113 31.192a13.465 13.465 0 007.297 2.136c8.75 0 13.539-7.246 13.539-13.528a13.8 13.8 0 00-.014-.616 9.573 9.573 0 002.373-2.457z"></path>
+          </svg>
+      </a>
+
+      <a href="https://www.instagram.com/ansonic/">
+          <svg viewBox="0 0 48 48">
+              <path fill="#FFF" 
+                  d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm-.112-32.63c2.775 0 3.104.013 4.195.061 1.015.045 1.563.216 1.928.358.483.186.832.413 1.193.775.365.365.588.71.779 1.193.142.365.312.917.357 1.927.049 1.096.06 1.424.06 4.196 0 2.771-.011 3.104-.06 4.195-.045 1.015-.215 1.563-.357 1.928a3.212 3.212 0 01-.775 1.193c-.365.365-.71.588-1.193.779-.365.142-.917.312-1.927.357-1.096.049-1.425.06-4.196.06-2.772 0-3.104-.011-4.196-.06-1.014-.045-1.562-.215-1.927-.357a3.212 3.212 0 01-1.193-.775 3.255 3.255 0 01-.78-1.193c-.141-.365-.312-.917-.356-1.928-.05-1.095-.061-1.424-.061-4.195 0-2.772.012-3.104.06-4.196.045-1.014.216-1.562.358-1.927.186-.483.414-.832.775-1.193.365-.366.71-.589 1.193-.78.365-.141.917-.312 1.927-.357 1.092-.048 1.42-.06 4.196-.06zm0-1.87c-2.82 0-3.173.012-4.281.06-1.104.05-1.863.228-2.52.484a5.07 5.07 0 00-1.842 1.2 5.09 5.09 0 00-1.201 1.839c-.256.661-.434 1.416-.483 2.52-.049 1.112-.061 1.465-.061 4.285 0 2.82.012 3.173.06 4.28.05 1.104.228 1.863.484 2.52a5.07 5.07 0 001.2 1.843 5.078 5.078 0 001.839 1.197c.661.255 1.416.434 2.52.483 1.108.048 1.46.06 4.28.06 2.82 0 3.174-.012 4.282-.06 1.103-.05 1.862-.228 2.52-.483a5.078 5.078 0 001.838-1.197 5.078 5.078 0 001.197-1.838c.255-.662.434-1.417.483-2.52.048-1.108.06-1.461.06-4.281 0-2.82-.012-3.173-.06-4.281-.05-1.104-.228-1.863-.483-2.52a4.865 4.865 0 00-1.19-1.846 5.078 5.078 0 00-1.837-1.197c-.662-.256-1.417-.434-2.52-.483-1.112-.053-1.465-.065-4.285-.065zm0 5.052a5.337 5.337 0 00-5.336 5.336 5.337 5.337 0 005.336 5.336 5.337 5.337 0 005.336-5.336 5.337 5.337 0 00-5.336-5.336zm0 8.797a3.462 3.462 0 110-6.923 3.462 3.462 0 010 6.923zm6.792-9.008a1.246 1.246 0 10-2.491 0 1.246 1.246 0 002.491 0z"></path>
+          </svg>
+      </a>
+  </div>
+
+  <p class="kodtext">Skapad av Tora-Batol Alsaegh Björsson i samarbete med Andreas Nilsson</p>
+
+  <div id="footerright">
+      <p class="plasticvoice">Plastic Voice Productions AB &copy; 2024</p>
+  </div>
+
+</div>
+<!-- //FOOTER -->
+
+</body>

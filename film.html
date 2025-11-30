@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+    
+<!-- HEAD -->
+    <head>
+        <meta charset=utf-8>
+        <title>Film - Andreas Nilsson</title>
+        <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+        <link rel='stylesheet' 
+          type='text/css' 
+          href='andreasny.css'>
+          <link rel= "icon" 
+              type="image/x-icon"
+              href="bilder/icon.png">
+        <link rel='stylesheet' type='text/css' href='gallerystyle.css'>
+    </head>
+<!-- //HEAD -->
+
+
+<!-- BODY -->
+    <body>
+        
+        <!-- HEADER -->
+    <nav>   
+        <div class="logo">
+            <h4>Andreas Nilsson</h4>
+        </div>
+
+    <ul class="nav-links">
+        <li>
+            <a href="index.html">Hem</a>
+        </li>
+        
+        <li>
+            <a href="CV.html">CV</a>
+        </li>
+        
+        <li>
+            <a href="rostarbeten.html">Röstarbeten</a>
+        </li>
+        
+        <li>
+            <a href="omandreas.html">Om Andreas</a>
+        </li>
+
+        <li>
+            <a href="blogg.html">Då och nu</a>
+        </li>
+
+        <li>
+            <a href="ljudbild.html">Ljud & Bild</a>
+        </li>
+        
+        <li>
+            <a href="kontakt.html">Kontakt</a>
+        </li>
+    </ul>
+    
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+          <a href="index.html">Hem</a>
+          <a href="CV.html">CV</a>
+          <a href="rostarbeten.html">Röstarbeten</a>
+          <a href="omandreas.html">Om Andreas</a>
+          <a href="blogg.html">Då och Nu</a>
+          <a href="ljudbild.html">Ljud & Bild</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
+      </div>
+      
+      <span class="opennav"
+          onclick="openNav()">&#9776;
+      </span>
+      
+    </nav>
+    <!-- //HEADER -->
+        
+        <!-- MAIN -->
+        <div id="filmbody">
+
+            <button onclick="topFunction()" 
+                    id="myBtn" 
+                    title="Gå till toppen av sidan">Topp
+                </button>
+            
+            <div class="baka">
+                <a href="ljudbild.html">
+                    <img id="tillbaka" src="bilder/backarrow.png">
+                </a>
+                <h1>Film</h1>
+            </div>
+
+            <h3>Tryck på någon av kategorierna för att se mer</h3>
+
+            <div id="knappar">
+                <button onclick="toggleBilder()" id="bilderButton">BILDER</button>
+                <button onclick="toggleVideor()" id="videorButton">VIDEOR</button>
+            </div>
+            
+            <div class="filmgalleri">
+
+                <div id="filmbilder">
+                <div class="gallery">
+                    <div class="gallery-item item-2x3">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/vlcsnap-2021-10-31-22h43m45s226.png" 
+                        data-src="filmbilder/vlcsnap-2021-10-31-22h43m45s226.png" 
+                        data-image="filmbilder/vlcsnap-2021-10-31-22h43m45s226.png" 
+                        data-title="Mörkertal - Arne Dahl - 2015" 
+                        alt="Mörkertal - Arne Dahl - 2015">
+                        <div class="caption"><span>Mörkertal</span></div>
+                    </div>
+             
+                    <div class="gallery-item item-4x3">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Arne Dahl-Mörkertal_3.png" 
+                        data-src="filmbilder/Arne Dahl-Mörkertal_3.png" 
+                        data-image="filmbilder/Arne Dahl-Mörkertal_3.png" 
+                        data-title="Mörkertal - Arne Dahl - 2015" 
+                        alt="Mörkertal - Arne Dahl - 2015">
+                        <div class="caption"><span>Mörkertal</span></div>
+                    </div>
+             
+                    <div class="gallery-item item-1x1">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/rosor.png" 
+                        data-src="filmbilder/rosor.png" 
+                        data-image="filmbilder/rosor.png" 
+                        data-title="Rosor, kyssar och döden - 2012" 
+                        alt="Rosor, kyssar och döden - 2012">
+                        <div class="caption"><span>Rosor, kyssar och döden</span></div>
+                    </div>
+             
+                    <div class="gallery-item item-4x3">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Rosor,kyssar och döden-2012.jpeg" 
+                        data-src="filmbilder/Rosor,kyssar och döden-2012.jpeg" 
+                        data-image="filmbilder/Rosor,kyssar och döden-2012.jpeg" 
+                        data-title="Rosor, kyssar och döden - 2012" 
+                        alt="Rosor, kyssar och döden - 2012">
+                        <div class="caption"><span>Rosor, kyssar och döden</span></div>
+                    </div>
+                    
+                    <div class="gallery-item item-2x3">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Rosor,kyssar och döden-yngre och äldre jag-2012.jpeg" 
+                        data-src="filmbilder/Rosor,kyssar och döden-yngre och äldre jag-2012.jpeg" 
+                        data-image="filmbilder/Rosor,kyssar och döden-yngre och äldre jag-2012.jpeg" 
+                        data-title="Rosor, kyssar och döden - 2012" 
+                        alt="Rosor, kyssar och döden - 2012">
+                        <div class="caption"><span>Rosor, kyssar och döden</span></div>
+                    </div>
+
+                    <div class="gallery-item item-3x2">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Rosor, kyssar och döden_2.png" 
+                        data-src="filmbilder/Rosor, kyssar och döden_2.png" 
+                        data-image="filmbilder/Rosor, kyssar och döden_2.png" 
+                        data-title="Rosor, kyssar och döden - 2012" 
+                        alt="Rosor, kyssar och döden - 2012">
+                        <div class="caption"><span>Rosor, kyssar och döden</span></div>
+                    </div>
+                    
+                    <div class="gallery-item item-3x2">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Rosor, kyssar och döden_4.png" 
+                        data-src="filmbilder/Rosor, kyssar och döden_4.png" 
+                        data-image="filmbilder/Rosor, kyssar och döden_4.png" 
+                        data-title="Rosor, kyssar och döden - 2012" 
+                        alt="Rosor, kyssar och döden - 2012">
+                        <div class="caption"><span>Rosor, kyssar och döden</span></div>
+                    </div>
+
+                    <div class="gallery-item item-3x2">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Rosor, kyssar och döden_6.png" 
+                        data-src="filmbilder/Rosor, kyssar och döden_6.png" 
+                        data-image="filmbilder/Rosor, kyssar och döden_6.png" 
+                        data-title="Rosor, kyssar och döden - 2012" 
+                        alt="Rosor, kyssar och döden - 2012">
+                        <div class="caption"><span>Rosor, kyssar och döden</span></div>
+                    </div>
+
+                    <div class="gallery-item item-3x2">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Stig-Helmer story-2010.jpeg" 
+                        data-src="filmbilder/Stig-Helmer story-2010.jpeg" 
+                        data-image="filmbilder/Stig-Helmer story-2010.jpeg" 
+                        data-title="The Stig-Helmer Story - 2010" 
+                        alt="The Stig-Helmer Story">
+                        <div class="caption"><span>The Stig-Helmer Story</span></div>
+                    </div>
+
+                    <div class="gallery-item item-3x2">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/Stig-Helmer story-Majoren-.jpeg" 
+                        data-src="filmbilder/Stig-Helmer story-Majoren-.jpeg" 
+                        data-image="filmbilder/Stig-Helmer story-Majoren-.jpeg" 
+                        data-title="The Stig-Helmer Story - 2010" 
+                        alt="The Stig-Helmer Story">
+                        <div class="caption"><span>The Stig-Helmer Story</span></div>
+                    </div>
+
+                    <div class="gallery-item item-3x4">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/The Stig-Helmer Story_5.png" 
+                        data-src="filmbilder/The Stig-Helmer Story_5.png" 
+                        data-image="filmbilder/The Stig-Helmer Story_5.png" 
+                        data-title="The Stig-Helmer Story - 2010" 
+                        alt="The Stig-Helmer Story">
+                        <div class="caption"><span>The Stig-Helmer Story</span></div>
+                    </div>
+                    
+                    <div class="gallery-item item-3x2">
+                        <img class="thumb placeholder" 
+                        src="filmbilder/vlcsnap-2020-04-15-22h41m53s115.png" 
+                        data-src="filmbilder/vlcsnap-2020-04-15-22h41m53s115.png" 
+                        data-image="filmbilder/vlcsnap-2020-04-15-22h41m53s115.png" 
+                        data-title="The Stig-Helmer Story - 2010" 
+                        alt="The Stig-Helmer Story">
+                        <div class="caption"><span>The Stig-Helmer Story</span></div>
+                    </div>
+                </div>
+                </div>
+
+                <div id="filmvideor">
+                
+                    <div id="videorutor">
+                        <div class="videoimg">
+                            <img src="filmbilder/bittersweet1thumb.jpg" onclick="openModal();currentSlide(1)" class="thumb">
+                            <p>Bittersweet Whiskey Sour<br>Del 1</p>
+                        </div>
+                        
+                        <div class="videoimg">
+                            <img src="filmbilder/bittersweet2thumb.jpg" onclick="openModal();currentSlide(2)" class="thumb">
+                            <p>Bittersweet Whiskey Sour<br>Del 2</p>
+                        </div>
+                    </div>
+
+
+                    <div id="myModal" class="modal">
+                        <span class="close cursor" onclick="closeModal()">&times;</span>
+                        <div class="modal-content">
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">1 / 2</div>
+                            <iframe width="100%" 
+                                    src="https://www.youtube.com/embed/j1Jh5wQTXew" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+                      
+                          <div class="mySlides">
+                            <div class="numbertext">2 / 2</div>
+                            <iframe width="100%" 
+                                    src="https://www.youtube.com/embed/tGHVYEIl4pw" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                          </div>
+                          
+                          <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                          <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                      
+                          <div class="column">
+                            <img class="demo cursor" src="filmbilder/bittersweet1thumb.jpg" style="width:100%" onclick="currentSlide(1)">
+                          </div>
+                          <div class="column">
+                            <img class="demo cursor" src="filmbilder/bittersweet2thumb.jpg" style="width:100%" onclick="currentSlide(2)">
+                          </div>
+    
+                        </div>
+                      </div>
+
+                </div>
+
+                <script>
+
+                    function openModal() {
+                        document.getElementById("myModal").style.display = "block";
+                    }
+
+                    function closeModal() {
+                        document.getElementById("myModal").style.display = "none";
+                    }
+
+                    var slideIndex = 1;
+                    showSlides(slideIndex);
+
+                    function plusSlides(n) {
+                        showSlides(slideIndex += n);
+                    }
+
+                    function currentSlide(n) {
+                        showSlides(slideIndex = n);
+                    }
+
+                    function showSlides(n) {
+                    var i;
+                    var slides = document.getElementsByClassName("mySlides");
+                    var dots = document.getElementsByClassName("demo");
+                    
+                    if (n > slides.length) {slideIndex = 1}
+                    if (n < 1) {slideIndex = slides.length}
+                    for (i = 0; i < slides.length; i++) {
+                        slides[i].style.display = "none";
+                    }
+                    for (i = 0; i < dots.length; i++) {
+                        dots[i].className = dots[i].className.replace(" active", "");
+                    }
+                    slides[slideIndex-1].style.display = "block";
+                    dots[slideIndex-1].className += " active";
+                    }
+
+                </script>
+
+            </div>
+
+            <!-- jQuery -->
+            <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js'></script>
+            
+            <!-- Gallery JS -->
+            <script src='gallery.js'></script>
+            
+            <script src="//cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+            <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+            <script>
+
+                function openNav() {
+                    document.getElementById("myNav").style.height = "100%";
+                }
+                                    
+                function closeNav() {
+                  document.getElementById("myNav").style.height = "0%";
+                }
+
+                //Get the button
+                var mybutton = document.getElementById("myBtn");
+
+                // When the user scrolls down 20px from the top of the document, show the button
+                window.onscroll = function() {scrollFunction()};
+
+                function scrollFunction() {
+                if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                    mybutton.style.display = "block";
+                } else {
+                    mybutton.style.display = "none";
+                }
+                }
+
+                // When the user clicks on the button, scroll to the top of the document
+                function topFunction() {
+                document.body.scrollTop = 0;
+                document.documentElement.scrollTop = 0;
+                }
+                
+                function toggleBilder() {
+                    var bilder = document.getElementById('filmbilder');
+                    var displaySetting = bilder.style.display;
+                    var bilderButton = document.getElementById('bilderButton');
+
+                    var videor = document.getElementById('filmvideor');
+
+                    if (displaySetting == 'block') {
+                        bilder.style.display = 'none';
+                        bilderButton.innerHTML = 'BILDER';
+                    }
+                    else {
+                        bilder.style.display = 'block';
+                        videor.style.display = 'none';
+                    }
+                }
+
+                function toggleVideor() {
+                    var videor = document.getElementById('filmvideor');
+                    var displaySetting = videor.style.display;
+                    var videorButton = document.getElementById('videorButton');
+
+                    var bilder = document.getElementById('filmbilder');
+
+                    if (displaySetting == 'block') {
+                        videor.style.display = 'none';
+                        videorButton.innerHTML = 'VIDEOR';
+                    }
+                    else {
+                        videor.style.display = 'block';
+                        bilder.style.display = 'none';
+                    }
+                }
+            </script>
+
+        </div>
+        <!-- //MAIN -->
+
+    <div class="fix"></div>
+
+    <!-- FOOTER -->
+    <div id="footer">
+
+        <div id="footericons">
+            <a href="https://www.facebook.com/plasticvoice">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm4.314-23.37l.572-3.741h-3.578V18.46c0-1.023.5-2.021 2.102-2.021h1.627v-3.186S27.561 13 26.149 13c-2.947 0-4.873 1.792-4.873 5.037v2.852H18v3.742h3.276v9.046a12.955 12.955 0 004.032 0v-9.046h3.006z"></path>
+                </svg>
+            </a>
+
+            <a href="https://twitter.com/voiceofnilsson">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm12.195-31.273a9.39 9.39 0 01-2.73.747 4.782 4.782 0 002.092-2.63 9.572 9.572 0 01-3.021 1.154 4.76 4.76 0 00-3.474-1.498 4.753 4.753 0 00-4.634 5.834 13.507 13.507 0 01-9.806-4.97 4.75 4.75 0 00-.644 2.39c0 1.648.838 3.105 2.116 3.956a4.766 4.766 0 01-2.156-.593v.059a4.755 4.755 0 003.818 4.661 4.77 4.77 0 01-2.152.082 4.772 4.772 0 004.444 3.304A9.547 9.547 0 0113 31.192a13.465 13.465 0 007.297 2.136c8.75 0 13.539-7.246 13.539-13.528a13.8 13.8 0 00-.014-.616 9.573 9.573 0 002.373-2.457z"></path>
+                </svg>
+            </a>
+
+            <a href="https://www.instagram.com/ansonic/">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFF" 
+                        d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm-.112-32.63c2.775 0 3.104.013 4.195.061 1.015.045 1.563.216 1.928.358.483.186.832.413 1.193.775.365.365.588.71.779 1.193.142.365.312.917.357 1.927.049 1.096.06 1.424.06 4.196 0 2.771-.011 3.104-.06 4.195-.045 1.015-.215 1.563-.357 1.928a3.212 3.212 0 01-.775 1.193c-.365.365-.71.588-1.193.779-.365.142-.917.312-1.927.357-1.096.049-1.425.06-4.196.06-2.772 0-3.104-.011-4.196-.06-1.014-.045-1.562-.215-1.927-.357a3.212 3.212 0 01-1.193-.775 3.255 3.255 0 01-.78-1.193c-.141-.365-.312-.917-.356-1.928-.05-1.095-.061-1.424-.061-4.195 0-2.772.012-3.104.06-4.196.045-1.014.216-1.562.358-1.927.186-.483.414-.832.775-1.193.365-.366.71-.589 1.193-.78.365-.141.917-.312 1.927-.357 1.092-.048 1.42-.06 4.196-.06zm0-1.87c-2.82 0-3.173.012-4.281.06-1.104.05-1.863.228-2.52.484a5.07 5.07 0 00-1.842 1.2 5.09 5.09 0 00-1.201 1.839c-.256.661-.434 1.416-.483 2.52-.049 1.112-.061 1.465-.061 4.285 0 2.82.012 3.173.06 4.28.05 1.104.228 1.863.484 2.52a5.07 5.07 0 001.2 1.843 5.078 5.078 0 001.839 1.197c.661.255 1.416.434 2.52.483 1.108.048 1.46.06 4.28.06 2.82 0 3.174-.012 4.282-.06 1.103-.05 1.862-.228 2.52-.483a5.078 5.078 0 001.838-1.197 5.078 5.078 0 001.197-1.838c.255-.662.434-1.417.483-2.52.048-1.108.06-1.461.06-4.281 0-2.82-.012-3.173-.06-4.281-.05-1.104-.228-1.863-.483-2.52a4.865 4.865 0 00-1.19-1.846 5.078 5.078 0 00-1.837-1.197c-.662-.256-1.417-.434-2.52-.483-1.112-.053-1.465-.065-4.285-.065zm0 5.052a5.337 5.337 0 00-5.336 5.336 5.337 5.337 0 005.336 5.336 5.337 5.337 0 005.336-5.336 5.337 5.337 0 00-5.336-5.336zm0 8.797a3.462 3.462 0 110-6.923 3.462 3.462 0 010 6.923zm6.792-9.008a1.246 1.246 0 10-2.491 0 1.246 1.246 0 002.491 0z"></path>
+                </svg>
+            </a>
+        </div>
+
+        <p class="kodtext">Skapad av Tora-Batol Alsaegh Björsson i samarbete med Andreas Nilsson</p>
+
+        <div id="footerright">
+            <p class="plasticvoice">Plastic Voice Productions AB &copy; 2024</p>
+        </div>
+
+    </div>
+    <!-- //FOOTER -->
+
+    </body>

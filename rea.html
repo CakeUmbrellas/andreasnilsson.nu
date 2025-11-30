@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+    
+<!-- HEAD -->
+    <head>
+        <meta charset=utf-8>
+        <title>R.E.A. - Andreas Nilsson</title>
+        <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+        <link rel='stylesheet' 
+          type='text/css' 
+          href='andreasny.css'>
+          <link rel= "icon" 
+              type="image/x-icon"
+              href="bilder/icon.png">
+          <link rel='stylesheet' type='text/css' href='gallerystyle.css'>
+    </head>
+<!-- //HEAD -->
+
+<!-- BODY -->
+    <body>
+        
+        <!-- HEADER -->
+    <nav>   
+        <div class="logo">
+            <h4>Andreas Nilsson</h4>
+        </div>
+
+    <ul class="nav-links">
+        <li>
+            <a href="index.html">Hem</a>
+        </li>
+        
+        <li>
+            <a href="CV.html">CV</a>
+        </li>
+        
+        <li>
+            <a href="rostarbeten.html">Röstarbeten</a>
+        </li>
+        
+        <li>
+            <a href="omandreas.html">Om Andreas</a>
+        </li>
+
+        <li>
+            <a href="blogg.html">Då och nu</a>
+        </li>
+
+        <li>
+            <a href="ljudbild.html">Ljud & Bild</a>
+        </li>
+        
+        <li>
+            <a href="kontakt.html">Kontakt</a>
+        </li>
+    </ul>
+    
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+          <a href="index.html">Hem</a>
+          <a href="CV.html">CV</a>
+          <a href="rostarbeten.html">Röstarbeten</a>
+          <a href="omandreas.html">Om Andreas</a>
+          <a href="blogg.html">Då och Nu</a>
+          <a href="ljudbild.html">Ljud & Bild</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
+      </div>
+      
+      <span class="opennav"
+          onclick="openNav()">&#9776;
+      </span>
+      
+    </nav>
+    <!-- //HEADER -->
+ 
+        <!-- MAIN -->
+        <div id="reabody">
+
+            <button onclick="topFunction()" 
+                    id="myBtn" 
+                    title="Gå till toppen av sidan">Topp
+            </button>
+
+            <div class="baka">
+                <a href="ljudbild.html">
+                    <img id="tillbaka" src="bilder/backarrow.png">
+                </a>
+                <h1>R.E.A.</h1>
+            </div>
+
+            <h3>Tryck på någon av kategorierna för att se mer</h3>
+
+            <div id="knappar">
+                <button onclick="toggleBilder()" id="bilderButton">BILDER</button>
+                <button onclick="toggleVideor()" id="videorButton">VIDEOR</button>
+                <button onclick="toggleHistoria()" id="historiaButton">HISTORIA</button>
+            </div>
+                
+            <div class="reagalleri">
+                <div id="reabilder">
+                    <div class="gallery">
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2000/919.jpg" 
+                            data-src="reabilder/2000/919.jpg" 
+                            data-image="reabilder/2000/919.jpg" 
+                            data-title="R.E.A. Söndagsöppet" 
+                            alt="Söndagsöppet">
+                            <div class="caption"><span>Söndagsöppet</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2000/1319.jpg" 
+                            data-src="reabilder/2000/1319.jpg" 
+                            data-image="reabilder/2000/1319.jpg" 
+                            data-title="R.E.A. Povel Svamel" 
+                            alt="Povel Svamel">
+                            <div class="caption"><span>Povel Svamel</span></div>
+                        </div>
+                        <div class="gallery-item item-4x3">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2000/3963.jpg" 
+                            data-src="reabilder/2000/3963.jpg" 
+                            data-image="reabilder/2000/3963.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt." 
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2000/1602.jpg" 
+                            data-src="reabilder/2000/1602.jpg" 
+                            data-image="reabilder/2000/1602.jpg" 
+                            data-title="Thomas Di Leva" 
+                            alt="Thomas Di Leva">
+                            <div class="caption"><span>Thomas Di Leva</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2000/1816.jpg" 
+                            data-src="reabilder/2000/1816.jpg" 
+                            data-image="reabilder/2000/1816.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt." 
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2000/3011.jpg" 
+                            data-src="reabilder/2000/3011.jpg" 
+                            data-image="reabilder/2000/3011.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt." 
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="reabilder/rea9071_100.jpg" 
+                            data-src="reabilder/rea9071_100.jpg" 
+                            data-image="reabilder/rea9071_100.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/Andreas2.jpg" 
+                            data-src="reabilder/Andreas2.jpg" 
+                            data-image="reabilder/Andreas2.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x3">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2000/1726.jpg" 
+                            data-src="reabilder/2000/1726.jpg" 
+                            data-image="reabilder/2000/1726.jpg" 
+                            data-title="Céline Dion" 
+                            alt="Céline Dion">
+                            <div class="caption"><span>Céline Dion</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/TreTanter-Big.jpg" 
+                            data-src="reabilder/TreTanter-Big.jpg" 
+                            data-image="reabilder/TreTanter-Big.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/REA_KalleAnka-2.jpg" 
+                            data-src="reabilder/REA_KalleAnka-2.jpg" 
+                            data-image="reabilder/REA_KalleAnka-2.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/IMG_1748.jpg" 
+                            data-src="reabilder/IMG_1748.jpg" 
+                            data-image="reabilder/IMG_1748.jpg" 
+                            data-title="ABBA:s Comeback"
+                            alt="ABBA:s Comeback">
+                            <div class="caption"><span>ABBA:s Comeback</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/IMG_2015.jpg" 
+                            data-src="reabilder/IMG_2015.jpg" 
+                            data-image="reabilder/IMG_2015.jpg" 
+                            data-title="ABBA:s Comeback"
+                            alt="ABBA:s Comeback">
+                            <div class="caption"><span>ABBA:s Comeback</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/image1.jpeg" 
+                            data-src="reabilder/image1.jpeg" 
+                            data-image="reabilder/image1.jpeg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/image2.jpeg" 
+                            data-src="reabilder/image2.jpeg" 
+                            data-image="reabilder/image2.jpeg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/image3.jpeg" 
+                            data-src="reabilder/image3.jpeg" 
+                            data-image="reabilder/image3.jpeg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/image4.jpeg" 
+                            data-src="reabilder/image4.jpeg" 
+                            data-image="reabilder/image4.jpeg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/image5.jpeg" 
+                            data-src="reabilder/image5.jpeg" 
+                            data-image="reabilder/image5.jpeg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/image6.jpeg" 
+                            data-src="reabilder/image6.jpeg" 
+                            data-image="reabilder/image6.jpeg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-2x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/image7.jpeg" 
+                            data-src="reabilder/image7.jpeg" 
+                            data-image="reabilder/image7.jpeg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2005/34.jpg" 
+                            data-src="reabilder/2005/34.jpg" 
+                            data-image="reabilder/2005/34.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                        <div class="gallery-item item-1x1">
+                            <img class="thumb placeholder" 
+                            src="reabilder/2005/25.jpg" 
+                            data-src="reabilder/2005/25.jpg" 
+                            data-image="reabilder/2005/25.jpg" 
+                            data-title="Roligt. Elakt. Aktuellt."
+                            alt="Roligt. Elakt. Aktuellt.">
+                            <div class="caption"><span>Roligt. Elakt. Aktuellt.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                    <div id="reavideor">
+
+                        <div id="videorutor">
+                            <div class="videoimg">
+                                <img src="reabilder/såsomihelvetetthumb.jpg" onclick="openModal();currentSlide(1)" class="thumb">
+                                <p>Såsom i helvetet</p>
+                            </div>
+                            
+                            <div class="videoimg">
+                                <img src="reabilder/abbascomebackthumb.jpg" onclick="openModal();currentSlide(2)" class="thumb">
+                                <p>ABBA:s Comeback</p>
+                            </div>
+    
+                            <div class="videoimg">
+                                <img src="reabilder/zonparodithumb.jpg" onclick="openModal();currentSlide(3)" class="thumb">
+                                <p>Zon parodi</p>
+                            </div>
+    
+                            <div class="videoimg">
+                                <img src="reabilder/absolutkidzthumb.jpg" onclick="openModal();currentSlide(4)" class="thumb">
+                                <p>Absolut Kidz parodi</p>
+                            </div>
+    
+                            <div class="videoimg">
+                                <img src="reabilder/andersekborgthumb.jpg" onclick="openModal();currentSlide(5)" class="thumb">
+                                <p>Anders Ekborg Smurfhits</p>
+                            </div>
+    
+                            <div class="videoimg">
+                                <img src="reabilder/anderslundinthumb.jpg" onclick="openModal();currentSlide(6)" class="thumb">
+                                <p>Anders Lundin raggar</p>
+                            </div>
+    
+                            <div class="videoimg">
+                                <img src="reabilder/crazyfrogthumb.jpg" onclick="openModal();currentSlide(7)" class="thumb">
+                                <p>Crazy Frog parodi</p>
+                              </div>
+    
+                        </div>
+    
+                        <div id="myModal" class="modal">
+                            <span class="close cursor" onclick="closeModal()">&times;</span>
+                            <div class="modal-content">
+                          
+                              <div class="mySlides">
+                                <div class="numbertext">1 / 7</div>
+                                <iframe width="100%" 
+                                        src="https://www.youtube.com/embed/JKa_mohvAd8" 
+                                        title="YouTube video player" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                </iframe>
+                            </div>
+                          
+                              <div class="mySlides">
+                                <div class="numbertext">2 / 7</div>
+                                <iframe width="100%" 
+                                        src="https://www.youtube.com/embed/nrdk2lDXReM" 
+                                        title="YouTube video player" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                </iframe>
+                              </div>
+                          
+                              <div class="mySlides">
+                                <div class="numbertext">3 / 7</div>
+                                <iframe width="100%"
+                                        src="https://www.youtube.com/embed/Vpc6dJ9vidg" 
+                                        title="YouTube video player" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                </iframe>
+                              </div>
+                              
+                              <div class="mySlides">
+                                <div class="numbertext">4 / 7</div>
+                                <iframe width="100%"
+                                        src="https://www.youtube.com/embed/n72iweX-8XI" 
+                                        title="YouTube video player" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                </iframe>
+                              </div>
+    
+                              <div class="mySlides">
+                                <div class="numbertext">5 / 7</div>
+                                <iframe width="100%"
+                                        src="https://www.youtube.com/embed/QX1jpP0SJKY" 
+                                        title="YouTube video player" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                </iframe>
+                              </div>
+    
+                              <div class="mySlides">
+                                <div class="numbertext">6 / 7</div>
+                                <iframe width="100%"
+                                        src="https://www.youtube.com/embed/LHpXNQprtlc" 
+                                        title="YouTube video player" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                </iframe>
+                              </div>
+    
+                              <div class="mySlides">
+                                <div class="numbertext">7 / 7</div>
+                                <iframe width="100%"
+                                        src="https://www.youtube.com/embed/xbUVwoerlWc" 
+                                        title="YouTube video player" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                </iframe>
+                              </div>
+                              
+                              <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                              <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                          
+                              <div class="column">
+                                <img class="demo cursor" src="reabilder/såsomihelvetetthumb.jpg" style="width:100%" onclick="currentSlide(1)">
+                              </div>
+                              <div class="column">
+                                <img class="demo cursor" src="reabilder/abbascomebackthumb.jpg" style="width:100%" onclick="currentSlide(2)">
+                              </div>
+                              <div class="column">
+                                <img class="demo cursor" src="reabilder/zonparodithumb.jpg" style="width:100%" onclick="currentSlide(3)">
+                              </div>
+                              <div class="column">
+                                <img class="demo cursor" src="reabilder/absolutkidzthumb.jpg" style="width:100%" onclick="currentSlide(4)">
+                              </div>
+                              <div class="column">
+                                <img class="demo cursor" src="reabilder/andersekborgthumb.jpg" style="width:100%" onclick="currentSlide(5)">
+                              </div>
+                              <div class="column">
+                                <img class="demo cursor" src="reabilder/anderslundinthumb.jpg" style="width:100%" onclick="currentSlide(6)">
+                              </div>
+                              <div class="column">
+                                <img class="demo cursor" src="reabilder/crazyfrogthumb.jpg" style="width:100%" onclick="currentSlide(7)">
+                              </div>
+                            
+                            </div>
+                        </div>
+
+                    </div>
+
+                <div id="reahistoria">
+                    <p id="reahistxt">
+            <h2><strong>Säsong 1-5
+                    <br>på Hamburger Börs</strong></h2>
+                        <br>
+                        R.E.A - Roligt Elakt Aktuellt hade sin ur-premiär den 21 januari 2000. Det har varit
+                        en fantastisk resa. Originalcasten var Janne Åström, Sissela Kyle, Babben Larsson,
+                        Anders Lundin och jag, Andreas Nilsson. Under många år blev det så att vi killar
+                        var kvar som nån slags kärna och tjejerna kom och gick men detta var alltså den
+                        första REA-konstellationen som höll på i 5 säsonger och när jag lämnade gruppen
+                        hade vi avverkat 14 säsonger under 9 års tid!
+                <br><br>Att vi skulle hålla på så länge trodde man inte den där dagen då regissören Hans
+                        Marklund sammanförde oss första gången. Fem totalt olika typer av aktörer skulle
+                        tillsammans med Hans och Calle Norlén skapa en ny typ av underhållning.
+                        Många kråkor var det som kraxade i kulisserna när det offentliggjordes eftersom
+                        flertalet av oss inte var kända publikdragande namn och faktum är att det inte
+                        såldes några biljetter förrän vi haft vårat första publikgenomdrag.
+                        Då började djungeltrumman gå och vi hade i princip fulla hus ända sedan dess.
+                        Formen som bestod av att driva hårt med den egna branschen har sedan dess
+                        blivit allenarådande så ett REA av idag skulle nog se helt annorlunda ut.
+                <br><br>Vi blev tillfrågade om vi ville föra över REA till TV-format så två vändor med SVT
+                        blev det under den här perioden. Våren 2001 och våren 2002. Totalt 16 halvtimmar
+                        med sketcher och sånger blev det och ett gäng gästartister avverkade vi. Tommy
+                        Körberg, Petra Nielsen, Josefin Nilsson, Lisa Nilsson, Björn Skifs, Björn Kjellman,
+                        Lena Philipsson, Claes Malmberg, Anneli Alhanko, Markoolio, Anne-Lie Rydé, Loa
+                        Falkman och Wenche Myhre var med och satte en liten extra krydda på
+                        programmen. Små inhopp även av Kim Andersson, Bert Karlsson, Per Morberg och
+                        Tina Nordström.
+                    <br>TV-serierna hade en ramhandling skriven av i huvudsak Anders Lundin och Hans
+                        Marklund. Ensemblen ändrade som vanligt i sista sekund. Ramhandling och
+                        videosketcher under åren framåt spelades huvudsakligen in av Action Film, Anders
+                        Jacobsson och Henrik Koehlman.
+                <br><br>Ansvariga för texterna till ordinarie show var under åren Calle Norlén, Hans
+                        Marklund, Anders Lundin, ja faktiskt hela ensemblen och bidrag har även kommit
+                        från Manusfamiljen samt Edward af Sillén och Daniel Rehn.
+                <br><br>Originalorkestern bestod av Kapellführern Kristoffer Nergårdh på pianinon, den
+                        basiske Robban Ivansson, rytmkoordinatorn Jonas Stadling och Esbjörn Öhrvall på
+                        luta extraordinaire. Under åren som följde var Stoffe och Jonas kvar som kärnan i
+                        orkestern och nya medlemmar på bas och gitarr tillkom allt eftersom. På gitarr har
+                        vi nämligen sett och hört Roger Gustafsson och Nick Malmeström. På bas Thomas
+                        Lindberg och Anders Kotz.
+                <br><br>Ljudgestapo nästan alla säsonger var David Granditsky. Inhopp samt en hel
+                        säsong gjordes av Anders &#39;Nypan&#39; Nyberg.
+                    <br>På monitor-sidan har vi huvudsakligen haft Steve Persson och Greg Neville vid
+                        spakarna.
+                    <br>Ljuset har designats och/eller levererats av Arne Dahl, Anders &quot;Q-lan&quot; Wallerts,
+                        Ola Fuchs, Jocke Lantz och sista säsongerna av Niclas Erdman.
+                    <br>Scenchef alla år den vidunderlige Roffe Sundin.
+                    <br>Mick Holmsten gjorde scenografin första säsongerna sedan tog Roffe med hjälp av
+                        Hans de resterande.
+                    <br>Chef för Kostym under alla år var den outtröttlige Lotta Borgman som även jobbade
+                        som påklädare.
+                    <br>Peruk och Mask signerat Julia Mengarelli.
+                    <br>Producent för hela spektaklet var Alan Evans.
+                    <br>Otaliga är de som vickat och assisterat på alla poster under åren. Utan er, ingen
+                        show!
+                <br><br>Efter säsong 5 var det dags för Hamburger Börs att pröva nya shower ett tag.
+                    <br>Hösten 2002 var det Lena Ph-showen som gjorde comeback i storstan. Till våren
+                        2003 blev det en ny show, Fantastix med Markoolio, Linda Lampenius och Cirkus
+                        Cirkör. Tyvärr blev inte den showen den succé som Börsen hoppats på så REA
+                        blev blixtinkallat och en ny show sattes ihop redan hösten 2003.
+                        <br>
+                        <br>
+                        <br>
+            <h2><strong>Säsong 6-7
+                     <br>på Hamburger Börs</strong></h2>
+                        <br>
+                        Efter ett uppehåll på 1 år så blev det då en fortsättning på R.E.A. Ensemblen var
+                        nästan densamma. Ny var Sussie Eriksson som ersatte Sissela Kyle som spelade
+                        revy på China-Teatern. Sussie som är otroligt allround passade in i gruppen direkt.
+                        Själva grundtanken med REA var att det var konceptet och föreställningen som
+                        hade huvudrollen och att vi skådespelare och artister skulle kunna komma och gå.
+                        Nu blev det så att ingen ville/vågade stiga av tåget den första vändan så vi fick
+                        aldrig testa om idéen fungerade.
+                    <br>Efter uppehållet så kom eldprovet. Skulle det gå att ersätta en av oss? Det visade
+                        sig att det gick. Och det kändes ju tryggt inför framtiden om delar av ensemblen
+                        skulle vilja stiga av en stund och göra något annat ett tag. Och det visade sig ju
+                        senare när Babben tog time out och kom tillbaka. Formen och föreställningen
+                        funkade.
+                        <br>
+                        <br>
+                        Både hösten 2003 och våren 2004 rullade på fantastiskt bra. Publik och
+                        recensenter jublade och vi hade fantastiskt kul på jobbet. Vi gjorde korta sketcher i
+                        Söndagsöppet under hösten och gjorde presentationerna av artisterna på den stora
+                        finalen i Melodifestivalen under våren. Då det enda media skriver om under denna
+                        period är melodifestivalen så beslutades det att vi varje torsdag skulle ha en
+                        temakväll. Schlagerfrossa, där vi blandade gamla R.E.A-schlagerlåtar med de nya
+                        schlagerartisternas alster.
+                    <br>Dessa kvällar bjöd vi in gästkonferencierer som ledde den fiktiva tävlingen. Gäster
+                        var Siw Malmkvist, Lena Ph, Mark Levengood, Pontus Gårdinger, Kristin
+                        Kaspersen, Josefine Sundström, Agneta Sjödin, Pernilla Wahlgren, Kattis Ahlström
+                        och Harald Treutiger. Vi körde Jullunch-shower i December och på våren testade vi
+                        två Brunschföreställningar, funkade utmärkt.
+                        <br>
+                        <br>
+                        <br>
+                <h2><strong>Säsong 8
+                     <br>på Hamburger Börs</strong></h2>
+                        <br>
+                        Den 8:e säsongen av R.E.A blev relativt kort men väldigt intensiv och inför utsålda
+                        salonger. Vår nya REA-medlem Anna Pettersson hoppade in och Babben hoppade
+                        ut. Babben skulle sjunga storbandsjazz och åka Sverige runt ett tag.
+                    <br>Anna som spelat allt från &#39;Personkrets 3:1&#39; (Norén) till ren underhållning i &#39;Pizzeria
+                        Gasolino&#39; (L-G Persson) och är en stark personlighet bidrog med en ny kraft i REA-
+                        familjen och till vår stora glädje skulle hon även vara med när vi nystartade den 27
+                        september 2005.
+                <br><br>Säsong 8 sträckte sig från 6 november till 18 december, tis-lör med ordinarie
+                        kvällsshowen och med Brunsch-shower i november samt Julshow-luncher i
+                        december.
+                <br><br>Inför denna säsong var tanken att vi skulle föra in en röd tråd i showen. Alla
+                        artistparodier och sketcher skulle utgå från en gemensam fest vilket kunde leda till
+                        nya och oväntade ingångar i spelet. Tyvärr öppnade spelperioden med att ett
+                        trappsteg rämnade och Janne gjorde sig så pass illa att han inte kunde medverka
+                        från säsongstart och två veckor framåt. Detta ledde till att vi var tvungna att bygga
+                        om hela showen på en dags varsel och slänga in gamla hits från förr. Regissören
+                        Hans Marklund kunde som tur var hoppa in och fylla ut i de gruppnummer som
+                        Janne var med i. När väl Janne kom tillbaks så behöll vi det gamla
+                        nummerrevytänket, så vår originalidé kunde inte genomföras denna gång.
+                <br><br>Däremot så hade vi de tre sista veckorna olika gäster i showen. Den första gästen
+                        var Maria Möller som rev ned applåder med sina artistimitationer. Den andra gästen
+                        var Katrin Sundberg som bl.a. gjorde ett fantastiskt Lill-Babs-nummer. Den tredje
+                        och sista gästen var Maria Lundqvist som gav julstressen ett ansikte. Tre geniala
+                        kvinnor som förnyade showen varje vecka.
+                        Sussie Eriksson lämnade oss efter denna säsong då hon fått en stor roll i &#39;Mamma
+                        Mia&#39; som hon för övrigt gjorde med bravur.
+                        <br>
+                        <br>
+                        <br>
+            <h2><strong>Säsong 9-10
+                    <br>på Hamburger Börs</strong></h2>
+                        <br>
+                        Hösten 2005 var det dags igen. Ny fräsch show med nytt fräscht ansikte.
+                        Maria Möller steg in efter Sussie Eriksson som Björn &amp; Benny stulit till
+                        Mamma Mia. Maria som varit med oss en vecka redan hösten 04 var då
+                        ett ganska oprövat kort men det funkade toppen och publiken gillade
+                        henne skarpt.
+                    <br>Överlag kändes den här säsongen som en av de jämnaste vi haft på
+                        länge i den mån att alla hade bra solonummer och gruppnumren var av
+                        genomgående hög standard. Publik och recensenter gav oss MVG och
+                        det kändes fantastiskt roligt att gå till jobbet. I December tillkom ett
+                        antal jullunch-shower så när väl julen infann sig var vi rätt slut .
+                <br><br>Vi fortsatte in på en förkortad 10e säsong våren 2006, vi spelade bara
+                        fram till slutet av februari. Men å andra sidan fick vi ett kärt besök av en
+                        gammal REA-artist dessa veckor. &#39;The return of Babben&#39;. Ett bejublat
+                        gästspel från vår första leading lady som blandade
+                        monologer och visor om vartannat.
+                <br><br>Sen gick REA i dvala under vår och sommar för att återigen dyka upp
+                        med premiär för den Elfte säsongen den 21/9-2006. Tyvärr, lämnade
+                        Maria och Anna oss för nya utmaningar men å andra sidan dök det upp
+                        två andra roliga tjejer.
+                        <br>
+                        <br>
+                        <br>
+            <h2><strong>Säsong 11-12
+                        <br>
+                        på Hamburger Börs</strong></h2>
+                        <br>
+                        På hösten 2006 introducerade vi två nya tjejer i REA. Annika Andersson,
+                        skarp revyräv från Falkenbergsrevyn och panelhöna i Time-Out samt
+                        Rachel Mohlin som kom från vass imitatör i Public Service på radion och
+                        Kvarteret Skatan på SVT. Två underbara människor som tillförde nya
+                        element i REA-showen. Hösten blev tuff med många spelningar, mot
+                        slutet var vi uppe i 9 i veckan men kul hade vi.
+                    <br>Vi visste redan på hösten att Annika var hos oss på lånad tid eftersom
+                        hon redan var kontrakterad för en annan föreställning men den tid hon
+                        var hos oss var fantastisk.
+                    <br>Som tur var för oss avslutade Sussie Eriksson sin period med Mamma
+                        Mia och kunde hoppa in i showen säsong 12 våren 2007 som blev en
+                        ganska kort men intensiv REA-säsong.
+                        <br>
+                        <br>
+                        <br>
+            <h2><strong>Säsong 13-14
+                    <br>på Hamburger Börs</strong></h2>
+                        <br>
+                        I Januari 2008 drog så den 13 säsongen igång. Till vår stora glädje
+                        fortsatte både Sussie och Rachel. Denna gång ville chefen se en Greatest
+                        hits av REA. Det ville väl inte riktigt vi eftersom risken att man tappar
+                        bort A i REA är överhängande så vi hittade en gyllene medelväg. Vi
+                        hittade på att REA firade 75 år som krogshow. Det gav oss mer
+                        spelutrymme att kunna både använda oss av gamla nummer och pressa
+                        in nya i formen. Hela föreställningen började som jubileumsshow med
+                        återblickar över de gångna 75 åren och där kunde vi pressa in allt från
+                        After Darks debutshow 1933 till idag och samtidigt trycka in dagsfärska
+                        referenser.
+                    <br>Denna show känns som den mest genomarbetade vi gjort och blev
+                        uppskattad både av publik och kritiker.
+                    <br>Under våren hade vi dessutom med oss gästartister som tillförde nya
+                        sidor till föreställningen. Gästerna var Svante Drake, Ola Forssmed,
+                        David &amp; Fofo, Morgan Alling och Babben Larsson. Alla med sina
+                        egenheter och specialiteter som gav oss många hjärtliga skratt.
+                <br><br>På hösten, säsong 14 bytte vi ut en hel del material och repeterade in
+                        både gammalt och nytt men formen REA-75 år behölls intakt. Inga
+                        gäster denna säsong så vi fick plats med desto mer eget material. Under
+                        spelperioden repade vi in ett helt nytt slutrace som kompletterade
+                        jubileumsformen ytterligare så när vi väl avslutade säsongen kändes
+                        föreställningen helt komplett.
+                <br><br>Min sista föreställning med REA blev den 20 december 2008.
+                        <br>
+                        <br>
+                        <br>
+                        <h2><strong>Säsong 15-</strong></h2>
+                        <br>
+                        2009 blev helt REA-fritt på Hamburger Börs och när det väl planerades
+                        en ny REA säsong 2010 så var jag och Janne Åström borta ur
+                        ensemblen.
+                    <br>Man strök ner en medlem och tog in två nya aktörer.
+                    <br>Ensemblen var nu bantad till 4 personer: Sussie Eriksson och Anders
+                        Lundin var kvar och in kom Ola Forssmed och Charlott Strandberg.
+                        Sedan vi lämnade REA har Hamburger Börs sålts till 2Entertain som låtit
+                        Wallmans ta över lokalerna. Nu spelas andra shower där och REA blev
+                        ett tag utlokaliserade till Göteborg med ny medlem, Anna Carlsson
+                        istället för Charlott. Nån vända till där Katrin Sundberg var med och den
+                        sista showens medlemmar blev Anders, Sussie, Ola och Rachel. REA gick
+                        i graven(?) med ett 15-årsjubileum på Intiman 2014.</p>
+                </div>
+
+                <script>
+
+                    function openModal() {
+                        document.getElementById("myModal").style.display = "block";
+                    }
+
+                    function closeModal() {
+                        document.getElementById("myModal").style.display = "none";
+                    }
+
+                    var slideIndex = 1;
+                    showSlides(slideIndex);
+
+                    function plusSlides(n) {
+                        showSlides(slideIndex += n);
+                    }
+
+                    function currentSlide(n) {
+                        showSlides(slideIndex = n);
+                    }
+
+                    function showSlides(n) {
+                    var i;
+                    var slides = document.getElementsByClassName("mySlides");
+                    var dots = document.getElementsByClassName("demo");
+                    
+                    if (n > slides.length) {slideIndex = 1}
+                    if (n < 1) {slideIndex = slides.length}
+                    for (i = 0; i < slides.length; i++) {
+                        slides[i].style.display = "none";
+                    }
+                    for (i = 0; i < dots.length; i++) {
+                        dots[i].className = dots[i].className.replace(" active", "");
+                    }
+                    slides[slideIndex-1].style.display = "block";
+                    dots[slideIndex-1].className += " active";
+                    }
+
+            </script>
+
+            </div>
+                
+                <!-- jQuery -->
+                <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js'></script>
+                            
+                <!-- Gallery JS -->
+                <script src='gallery.js'></script>
+
+                <script src="//cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
+                <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+                <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+                <script>
+                    function openNav() {
+                        document.getElementById("myNav").style.height = "100%";
+                    }
+
+                    function closeNav() {
+                        document.getElementById("myNav").style.height = "0%";
+                    }
+    
+                    //Get the button
+                    var mybutton = document.getElementById("myBtn");
+    
+                    // When the user scrolls down 20px from the top of the document, show the button
+                    window.onscroll = function() {scrollFunction()};
+    
+                    function scrollFunction() {
+                    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                        mybutton.style.display = "block";
+                    } else {
+                        mybutton.style.display = "none";
+                    }
+                    }
+    
+                    // When the user clicks on the button, scroll to the top of the document
+                    function topFunction() {
+                    document.body.scrollTop = 0;
+                    document.documentElement.scrollTop = 0;
+                    }
+                    
+                    function toggleBilder() {
+                    var bilder = document.getElementById('reabilder');
+                    var displaySetting = bilder.style.display;
+                    var bilderButton = document.getElementById('bilderButton');
+
+                    var videor = document.getElementById('reavideor');
+                    var hist = document.getElementById('reahistoria');
+
+                    if (displaySetting == 'block') {
+                        bilder.style.display = 'none';
+                        bilderButton.innerHTML = 'BILDER';
+                    }
+                    else {
+                        bilder.style.display = 'block';
+                        videor.style.display = 'none';
+                        hist.style.display = 'none';
+                    }
+                }
+
+                function toggleVideor() {
+                    var videor = document.getElementById('reavideor');
+                    var displaySetting = videor.style.display;
+                    var videorButton = document.getElementById('videorButton');
+
+                    var bilder = document.getElementById('reabilder');
+                    var hist = document.getElementById('reahistoria');
+
+                    if (displaySetting == 'block') {
+                        videor.style.display = 'none';
+                        videorButton.innerHTML = 'VIDEOR';
+                    }
+                    else {
+                        videor.style.display = 'block';
+                        bilder.style.display = 'none';
+                        hist.style.display = 'none';
+                    }
+                }
+
+                function toggleHistoria() {
+                    var hist = document.getElementById('reahistoria');
+                    var displaySetting = hist.style.display;
+                    var historiaButton = document.getElementById('historiaButton');
+
+                    var bilder = document.getElementById('reabilder');
+                    var videor = document.getElementById('reavideor');
+
+                    if (displaySetting == 'block') {
+                        hist.style.display = 'none';
+                        historiaButton.innerHTML = 'HISTORIA';
+                    }
+                    else {
+                        hist.style.display = 'block';
+                        videor.style.display = 'none';
+                        bilder.style.display = 'none';
+                    }
+                }
+                </script>
+
+        </div>
+        <!-- //MAIN -->
+    
+<div class="fix"></div>
+    
+<!-- FOOTER -->
+<div id="footer">
+
+    <div id="footericons">
+        <a href="https://www.facebook.com/plasticvoice">
+            <svg viewBox="0 0 48 48">
+                <path fill="#FFF" 
+                    d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm4.314-23.37l.572-3.741h-3.578V18.46c0-1.023.5-2.021 2.102-2.021h1.627v-3.186S27.561 13 26.149 13c-2.947 0-4.873 1.792-4.873 5.037v2.852H18v3.742h3.276v9.046a12.955 12.955 0 004.032 0v-9.046h3.006z"></path>
+            </svg>
+        </a>
+
+        <a href="https://twitter.com/voiceofnilsson">
+            <svg viewBox="0 0 48 48">
+                <path fill="#FFF" 
+                    d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm12.195-31.273a9.39 9.39 0 01-2.73.747 4.782 4.782 0 002.092-2.63 9.572 9.572 0 01-3.021 1.154 4.76 4.76 0 00-3.474-1.498 4.753 4.753 0 00-4.634 5.834 13.507 13.507 0 01-9.806-4.97 4.75 4.75 0 00-.644 2.39c0 1.648.838 3.105 2.116 3.956a4.766 4.766 0 01-2.156-.593v.059a4.755 4.755 0 003.818 4.661 4.77 4.77 0 01-2.152.082 4.772 4.772 0 004.444 3.304A9.547 9.547 0 0113 31.192a13.465 13.465 0 007.297 2.136c8.75 0 13.539-7.246 13.539-13.528a13.8 13.8 0 00-.014-.616 9.573 9.573 0 002.373-2.457z"></path>
+            </svg>
+        </a>
+
+        <a href="https://www.instagram.com/ansonic/">
+            <svg viewBox="0 0 48 48">
+                <path fill="#FFF" 
+                    d="M24 48C10.745 48 0 37.255 0 24S10.745 0 24 0s24 10.745 24 24-10.745 24-24 24zm-.112-32.63c2.775 0 3.104.013 4.195.061 1.015.045 1.563.216 1.928.358.483.186.832.413 1.193.775.365.365.588.71.779 1.193.142.365.312.917.357 1.927.049 1.096.06 1.424.06 4.196 0 2.771-.011 3.104-.06 4.195-.045 1.015-.215 1.563-.357 1.928a3.212 3.212 0 01-.775 1.193c-.365.365-.71.588-1.193.779-.365.142-.917.312-1.927.357-1.096.049-1.425.06-4.196.06-2.772 0-3.104-.011-4.196-.06-1.014-.045-1.562-.215-1.927-.357a3.212 3.212 0 01-1.193-.775 3.255 3.255 0 01-.78-1.193c-.141-.365-.312-.917-.356-1.928-.05-1.095-.061-1.424-.061-4.195 0-2.772.012-3.104.06-4.196.045-1.014.216-1.562.358-1.927.186-.483.414-.832.775-1.193.365-.366.71-.589 1.193-.78.365-.141.917-.312 1.927-.357 1.092-.048 1.42-.06 4.196-.06zm0-1.87c-2.82 0-3.173.012-4.281.06-1.104.05-1.863.228-2.52.484a5.07 5.07 0 00-1.842 1.2 5.09 5.09 0 00-1.201 1.839c-.256.661-.434 1.416-.483 2.52-.049 1.112-.061 1.465-.061 4.285 0 2.82.012 3.173.06 4.28.05 1.104.228 1.863.484 2.52a5.07 5.07 0 001.2 1.843 5.078 5.078 0 001.839 1.197c.661.255 1.416.434 2.52.483 1.108.048 1.46.06 4.28.06 2.82 0 3.174-.012 4.282-.06 1.103-.05 1.862-.228 2.52-.483a5.078 5.078 0 001.838-1.197 5.078 5.078 0 001.197-1.838c.255-.662.434-1.417.483-2.52.048-1.108.06-1.461.06-4.281 0-2.82-.012-3.173-.06-4.281-.05-1.104-.228-1.863-.483-2.52a4.865 4.865 0 00-1.19-1.846 5.078 5.078 0 00-1.837-1.197c-.662-.256-1.417-.434-2.52-.483-1.112-.053-1.465-.065-4.285-.065zm0 5.052a5.337 5.337 0 00-5.336 5.336 5.337 5.337 0 005.336 5.336 5.337 5.337 0 005.336-5.336 5.337 5.337 0 00-5.336-5.336zm0 8.797a3.462 3.462 0 110-6.923 3.462 3.462 0 010 6.923zm6.792-9.008a1.246 1.246 0 10-2.491 0 1.246 1.246 0 002.491 0z"></path>
+            </svg>
+        </a>
+    </div>
+
+    <p class="kodtext">Skapad av Tora-Batol Alsaegh Björsson i samarbete med Andreas Nilsson</p>
+
+    <div id="footerright">
+        <p class="plasticvoice">Plastic Voice Productions AB &copy; 2024</p>
+    </div>
+
+</div>
+<!-- //FOOTER -->
+    
+</body>
