@@ -254,14 +254,13 @@ nav {
     font-size: 2vmax;
     color: #ececec;
     padding-top: 5px;
-    padding-bottom: 25px;
     text-align: center;
     margin: 0 25px;
 }
 
 @media screen and (min-width: 768px) {
     #framat {
-        max-width: 1000px;
+        max-width: 700px;
         margin: auto;
     }
 }
@@ -295,13 +294,13 @@ nav {
 
 @media screen and (min-width: 1440px) {
     #vadhandar {
-        font-size: 5vh;
+        font-size: 6vh;
     }
     #framat {
-        font-size: 3vh;
+        font-size: 3.5vh;
     }
     .indexactors {
-        font-size: 3vh;
+        font-size: 4vh;
     }
 }
 
